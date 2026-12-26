@@ -1,0 +1,2322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#0b192c" />
+  <title>Eng/ Oufaa | بنك أسئلة مبادئ الإدارة — النيل 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Executive Pearl & Champagne Gold (Light Mode) */
+      --bg: #f5f3ee;
+      --bg-pattern: rgba(11, 25, 44, 0.032);
+      --surface: #ffffff;
+      --surface-elevated: #fdfcfa;
+      --surface-soft: #f2efe8;
+      --surface-hover: #ece7dc;
+      --border: #e5dfd2;
+      --border-strong: #d3cab7;
+
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --navy: #0b192c;
+      --navy-2: #152a45;
+      --navy-soft: #eef2f7;
+
+      --gold: #b8893a;
+      --gold-bright: #d4af37;
+      --gold-light: #f0d78c;
+      --gold-soft: rgba(184, 137, 58, 0.11);
+      --gold-border: rgba(184, 137, 58, 0.38);
+
+      --ok: #059669;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --ok-text: #065f46;
+
+      --bad: #dc2626;
+      --bad-bg: #fef2f2;
+      --bad-border: #f43f5e;
+      --bad-text: #881337;
+
+      --exp-bg: #f8fafc;
+      --exp-border: #b8893a;
+      --warn-bg: #fffbeb;
+      --warn-border: #d97706;
+      --warn-text: #92400e;
+
+      --shadow-sm: 0 1px 3px rgba(11, 25, 44, 0.05);
+      --shadow-md: 0 8px 24px -6px rgba(11, 25, 44, 0.08), 0 2px 6px -1px rgba(11, 25, 44, 0.04);
+      --shadow-lg: 0 20px 50px -12px rgba(11, 25, 44, 0.16);
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 9px;
+      --font-body: "IBM Plex Sans Arabic", "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+      --font-display: "Cairo", "IBM Plex Sans Arabic", sans-serif;
+      --font-serif: "Playfair Display", Georgia, serif;
+    }
+
+    [data-theme="dark"] {
+      /* Executive Obsidian & Antique Gold (Dark Mode) */
+      --bg: #070d18;
+      --bg-pattern: rgba(212, 175, 55, 0.045);
+      --surface: #101a2c;
+      --surface-elevated: #142238;
+      --surface-soft: #17253d;
+      --surface-hover: #1e2f4d;
+      --border: #20314f;
+      --border-strong: #2d4268;
+
+      --text: #f5f2eb;
+      --text-secondary: #b6c2d4;
+      --text-muted: #8494ad;
+
+      --navy: #e6c670;
+      --navy-2: #d4af37;
+      --navy-soft: rgba(212, 175, 55, 0.12);
+
+      --gold: #d4af37;
+      --gold-bright: #ecd078;
+      --gold-light: #f6e4a8;
+      --gold-soft: rgba(212, 175, 55, 0.12);
+      --gold-border: rgba(212, 175, 55, 0.35);
+
+      --ok: #34d399;
+      --ok-bg: rgba(16, 185, 129, 0.13);
+      --ok-border: #10b981;
+      --ok-text: #a7f3d0;
+
+      --bad: #fb7185;
+      --bad-bg: rgba(244, 63, 94, 0.14);
+      --bad-border: #f43f5e;
+      --bad-text: #fecdd3;
+
+      --exp-bg: rgba(255, 255, 255, 0.035);
+      --exp-border: #d4af37;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: #f59e0b;
+      --warn-text: #fde68a;
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px -8px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 24px 54px -14px rgba(0, 0, 0, 0.65);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(184, 137, 58, 0.06) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(11, 25, 44, 0.05) 0%, transparent 40%),
+        radial-gradient(var(--bg-pattern) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    [data-theme="dark"] body {
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.07) 0%, transparent 44%),
+        radial-gradient(circle at 86% 20%, rgba(16, 185, 129, 0.04) 0%, transparent 42%),
+        radial-gradient(var(--bg-pattern) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 26px 26px;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    /* ============================================================
+       ENTRY SCREEN — EXECUTIVE MIDNIGHT & GOLD GLASS
+       ============================================================ */
+    #entry-screen {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 84% 82%, rgba(15, 118, 110, 0.22) 0%, transparent 45%),
+        linear-gradient(145deg, #060b14 0%, #0b192c 48%, #0f233c 100%);
+    }
+
+    #entry-screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(212, 175, 55, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(circle at 50% 50%, rgba(0,0,0,0.85) 0%, transparent 78%);
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, rgba(0,0,0,0.85) 0%, transparent 78%);
+      pointer-events: none;
+    }
+
+    .entry-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(70px);
+      pointer-events: none;
+      opacity: 0.45;
+      animation: floatOrb 12s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 280px;
+      height: 280px;
+      background: rgba(212, 175, 55, 0.35);
+      top: -60px;
+      right: -50px;
+    }
+
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      background: rgba(16, 185, 129, 0.25);
+      bottom: -80px;
+      left: -60px;
+      animation-delay: -6s;
+    }
+
+    @keyframes floatOrb {
+      from { transform: translate(0, 0) scale(1); }
+      to { transform: translate(-24px, 20px) scale(1.08); }
+    }
+
+    .entry-card-frame {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 470px;
+      padding: 1.5px;
+      border-radius: 28px;
+      background: linear-gradient(150deg, rgba(240, 215, 140, 0.72), rgba(212, 175, 55, 0.14) 38%, rgba(255, 255, 255, 0.12) 68%, rgba(212, 175, 55, 0.45));
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55), 0 0 60px rgba(212, 175, 55, 0.08);
+      animation: cardIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .entry-card {
+      background: linear-gradient(170deg, rgba(16, 30, 50, 0.94) 0%, rgba(9, 18, 32, 0.96) 100%);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 26.5px;
+      padding: 36px 28px 28px;
+      text-align: center;
+      color: #f8f6f0;
+    }
+
+    .entry-crest {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 14px;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.05));
+      border: 1px solid rgba(240, 215, 140, 0.42);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      color: #f0d78c;
+    }
+
+    .brand-signature {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      direction: ltr;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(240, 215, 140, 0.36);
+      color: #f3dc93;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.7px;
+      margin-bottom: 18px;
+    }
+
+    .brand-signature .sig-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #f0d78c;
+      box-shadow: 0 0 8px #f0d78c;
+    }
+
+    .entry-edition {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: rgba(226, 232, 240, 0.75);
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      background: linear-gradient(180deg, #ffffff 30%, #e7d7a7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .entry-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 auto 12px;
+      width: 150px;
+    }
+
+    .entry-ornament span {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.65), transparent);
+    }
+
+    .entry-ornament i {
+      width: 6px;
+      height: 6px;
+      background: #d4af37;
+      transform: rotate(45deg);
+      display: block;
+      box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+    }
+
+    .entry-sub {
+      font-size: 0.92rem;
+      color: rgba(203, 213, 225, 0.88);
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .entry-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 16px;
+      padding: 14px 6px;
+      margin-bottom: 24px;
+    }
+
+    .entry-stat {
+      position: relative;
+      padding: 0 6px;
+    }
+
+    .entry-stat:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 12%;
+      height: 76%;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+    }
+
+    .entry-stat strong {
+      display: block;
+      font-size: 1.48rem;
+      font-weight: 800;
+      color: #f3dc93;
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .entry-stat span {
+      font-size: 0.74rem;
+      color: rgba(203, 213, 225, 0.82);
+      font-weight: 500;
+    }
+
+    .start-btn {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      padding: 15px 24px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+      color: #0b192c;
+      background: linear-gradient(135deg, #f3dc93 0%, #d4af37 52%, #b98a32 100%);
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .start-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+      transform: skewX(-20deg);
+      transition: left 0.65s ease;
+    }
+
+    .start-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(212, 175, 55, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      filter: brightness(1.04);
+    }
+
+    .start-btn:hover::after {
+      left: 160%;
+    }
+
+    .start-btn:active {
+      transform: translateY(0) scale(0.985);
+    }
+
+    .resume-hint {
+      display: none;
+      margin-top: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #a7f3d0;
+      font-size: 0.81rem;
+      font-weight: 600;
+    }
+
+    .entry-footer {
+      margin-top: 22px;
+      font-size: 0.76rem;
+      color: rgba(148, 163, 184, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .entry-footer strong {
+      color: #e8cf80;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    /* ============================================================
+       EXAM APP SHELL
+       ============================================================ */
+    #exam-app {
+      display: none;
+      padding-bottom: 52px;
+      animation: fadeIn 0.35s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Slim Frosted Sticky Header */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 22, 39, 0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #f8f6f0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+
+    .top-bar::after {
+      content: "";
+      display: block;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+    }
+
+    .top-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 7px 14px 6px;
+    }
+
+    .top-row-1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .top-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .top-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      direction: ltr;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(212, 175, 55, 0.08));
+      border: 1px solid rgba(240, 215, 140, 0.42);
+      color: #f3dc93;
+      font-family: var(--font-serif);
+      font-size: 0.77rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
+
+    .top-title {
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      height: 29px;
+      padding: 0 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      color: #e2e8f0;
+      font-size: 0.73rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-btn.square {
+      width: 29px;
+      padding: 0;
+    }
+
+    .icon-btn:hover {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: rgba(240, 215, 140, 0.45);
+      color: #f8e7ab;
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .stat-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 3px 6px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-chip b {
+      color: #ffffff;
+      font-size: 0.79rem;
+      font-weight: 700;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-gold { background: #e8c96b; }
+    .dot-ok { background: #34d399; }
+    .dot-bad { background: #fb7185; }
+    .dot-slate { background: #94a3b8; }
+
+    .stat-chip.c-pct {
+      background: rgba(212, 175, 55, 0.13);
+      border-color: rgba(212, 175, 55, 0.28);
+      color: #f0d78c;
+    }
+    .stat-chip.c-pct b { color: #faebc0; }
+
+    .stat-chip.c-ok {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(52, 211, 153, 0.28);
+      color: #a7f3d0;
+    }
+    .stat-chip.c-ok b { color: #d1fae5; }
+
+    .stat-chip.c-bad {
+      background: rgba(244, 63, 94, 0.14);
+      border-color: rgba(251, 113, 133, 0.28);
+      color: #fecdd3;
+    }
+    .stat-chip.c-bad b { color: #ffe4e6; }
+
+    .progress-track {
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.09);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #b8893a, #f0d78c 55%, #10b981);
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ============================================================
+       MAIN CONTAINER, TABS & TOOLBAR
+       ============================================================ */
+    .container {
+      max-width: 900px;
+      margin: 18px auto 0;
+      padding: 0 14px;
+    }
+
+    /* Segmented Tabs */
+    .tabs-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover:not(.active) {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #0b192c 0%, #152a45 100%);
+      color: #f8f6f0;
+      border-color: rgba(212, 175, 55, 0.45);
+      box-shadow: 0 6px 16px -4px rgba(11, 25, 44, 0.28);
+    }
+
+    [data-theme="dark"] .tab-btn.active {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.08));
+      color: #f6e4a8;
+      border-color: rgba(212, 175, 55, 0.48);
+    }
+
+    .tab-count {
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(212, 175, 55, 0.24);
+      color: #f3dc93;
+    }
+
+    /* Filter & Search Bar */
+    .filter-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill:hover:not(.active) {
+      border-color: var(--gold-border);
+      color: var(--text);
+    }
+
+    .filter-pill.active {
+      background: var(--navy-soft);
+      border-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .pill-cnt {
+      font-size: 0.69rem;
+      opacity: 0.8;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .filter-tools-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 34px;
+      padding: 0 32px 0 28px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 500;
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--gold);
+      background: var(--surface);
+    }
+
+    .search-clear {
+      position: absolute;
+      left: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: none;
+      background: var(--border);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .search-clear.show { display: inline-flex; }
+
+    /* Sleek iOS-style Toggle Switch */
+    .switch-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .switch-input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-track {
+      position: relative;
+      width: 34px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      transition: background 0.2s ease;
+    }
+
+    .switch-track::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .switch-input:checked + .switch-track {
+      background: linear-gradient(135deg, #b8893a, #d4af37);
+    }
+
+    .switch-input:checked + .switch-track::after {
+      transform: translateX(-14px);
+    }
+
+    /* Results meta hint */
+    .results-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 0 4px 8px;
+    }
+
+    /* ============================================================
+       QUESTION CARDS — EDITORIAL LUXURY
+       ============================================================ */
+    .q-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      transition: border-color 0.22s ease, transform 0.18s ease, box-shadow 0.22s ease;
+    }
+
+    .q-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 4px;
+      background: transparent;
+      transition: background 0.25s ease;
+    }
+
+    .q-card.is-correct {
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+    .q-card.is-correct::before {
+      background: linear-gradient(180deg, #10b981, #059669);
+    }
+
+    .q-card.is-wrong {
+      border-color: rgba(244, 63, 94, 0.45);
+    }
+    .q-card.is-wrong::before {
+      background: linear-gradient(180deg, #f43f5e, #be123c);
+    }
+
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-num {
+      flex-shrink: 0;
+      min-width: 36px;
+      height: 30px;
+      padding: 0 8px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, #0b192c, #183254);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: #f3dc93;
+      font-weight: 700;
+      font-size: 0.84rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-variant-numeric: tabular-nums;
+      box-shadow: 0 4px 10px -4px rgba(11, 25, 44, 0.4);
+    }
+
+    .q-card.is-correct .q-num {
+      background: linear-gradient(145deg, #059669, #047857);
+      border-color: rgba(167, 243, 208, 0.4);
+      color: #ffffff;
+    }
+
+    .q-card.is-wrong .q-num {
+      background: linear-gradient(145deg, #e11d48, #be123c);
+      border-color: rgba(254, 205, 211, 0.4);
+      color: #ffffff;
+    }
+
+    .q-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .q-text {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.62;
+    }
+
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge-tf {
+      color: #0f766e;
+      background: rgba(15, 118, 110, 0.08);
+      border-color: rgba(15, 118, 110, 0.25);
+    }
+
+    [data-theme="dark"] .badge-tf {
+      color: #5eead4;
+      background: rgba(45, 212, 191, 0.11);
+      border-color: rgba(45, 212, 191, 0.28);
+    }
+
+    .badge-gold {
+      color: var(--gold);
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+    }
+
+    .badge-warn {
+      color: var(--warn-text);
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    /* Options */
+    .opts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .opts-tf {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+
+    .opts-tf .opt-btn {
+      flex: 1;
+      min-width: 140px;
+      justify-content: flex-start;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      text-align: right;
+      padding: 11px 13px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 0.94rem;
+      font-weight: 500;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+      background: var(--gold-soft);
+      transform: translateX(-2px);
+      box-shadow: 0 4px 12px -4px rgba(184, 137, 58, 0.2);
+    }
+
+    .opt-btn:active:not(:disabled) {
+      transform: scale(0.992);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-size: 0.79rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) .opt-key {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #ffffff;
+    }
+
+    .opt-label { flex: 1; }
+
+    .opt-mark {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+    }
+
+    .opt-btn.opt-correct {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+      font-weight: 700;
+    }
+
+    .opt-btn.opt-correct .opt-key {
+      background: var(--ok-border);
+      border-color: var(--ok-border);
+      color: #ffffff;
+    }
+
+    .opt-btn.opt-correct .opt-mark {
+      background: rgba(16, 185, 129, 0.18);
+      color: var(--ok);
+    }
+
+    .opt-btn.opt-wrong {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: var(--bad-text);
+      font-weight: 700;
+    }
+
+    .opt-btn.opt-wrong .opt-key {
+      background: var(--bad-border);
+      border-color: var(--bad-border);
+      color: #ffffff;
+    }
+
+    .opt-btn.opt-wrong .opt-mark {
+      background: rgba(244, 63, 94, 0.18);
+      color: var(--bad);
+    }
+
+    .opt-btn.opt-dim:disabled {
+      opacity: 0.62;
+    }
+
+    /* Explanation Callout */
+    .exp-box {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--exp-bg);
+      border: 1px solid var(--border);
+      border-right: 3.5px solid var(--exp-border);
+      font-size: 0.87rem;
+      line-height: 1.68;
+      color: var(--text-secondary);
+    }
+
+    .exp-box.show {
+      display: block;
+      animation: slideReveal 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes slideReveal {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .exp-title {
+      font-weight: 700;
+      font-size: 0.83rem;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .exp-title.t-ok { color: var(--ok); }
+    .exp-title.t-bad { color: var(--bad); }
+    .exp-title.t-info { color: var(--gold); }
+
+    /* Scientific Terms Controls */
+    .term-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 6px;
+    }
+
+    .term-select {
+      flex: 1;
+      min-width: 195px;
+      height: 42px;
+      padding: 0 12px 0 34px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8893a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 10px center;
+      transition: border-color 0.15s ease;
+    }
+
+    .term-select:focus {
+      border-color: var(--gold);
+    }
+
+    .term-select:disabled {
+      opacity: 0.72;
+      cursor: default;
+    }
+
+    .btn-exec {
+      height: 42px;
+      padding: 0 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+
+    .btn-exec:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0b192c, #173052);
+      border-color: rgba(212, 175, 55, 0.4);
+      color: #f6e4a8;
+      box-shadow: 0 6px 14px -4px rgba(11, 25, 44, 0.35);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-1px);
+      filter: brightness(1.1);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f3dc93 0%, #d4af37 60%, #b98a32 100%);
+      color: #0b192c;
+      box-shadow: 0 6px 16px -4px rgba(184, 137, 58, 0.4);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      transform: translateY(-1px);
+      filter: brightness(1.04);
+    }
+
+    .btn-ghost {
+      background: var(--surface-soft);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover:not(:disabled) {
+      border-color: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn-danger {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: var(--bad-text);
+    }
+
+    .term-ans-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 6px 0 8px;
+      padding: 4px 13px;
+      border-radius: 999px;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-text);
+      font-weight: 700;
+      font-size: 0.87rem;
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--surface);
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .empty-state svg {
+      margin-bottom: 10px;
+      color: var(--gold);
+      opacity: 0.85;
+    }
+
+    /* ============================================================
+       BOTTOM SUMMARY DASHBOARD CARD
+       ============================================================ */
+    .summary-card {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px 20px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #0b192c, #d4af37, #10b981);
+    }
+
+    .summary-layout {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .ring-wrap {
+      position: relative;
+      width: 118px;
+      height: 118px;
+      flex-shrink: 0;
+    }
+
+    .ring-svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+    }
+
+    .ring-bg {
+      fill: none;
+      stroke: var(--surface-soft);
+      stroke-width: 9;
+    }
+
+    .ring-prog {
+      fill: none;
+      stroke: url(#ringGoldGrad);
+      stroke-width: 9;
+      stroke-linecap: round;
+      stroke-dasharray: 289.03;
+      stroke-dashoffset: 289.03;
+      transition: stroke-dashoffset 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ring-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ring-center strong {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ring-center span {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .summary-content {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .summary-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .sum-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+
+    .sum-box strong {
+      display: block;
+      font-size: 1.18rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sum-box span {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .summary-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .site-footer .brand-ft {
+      direction: ltr;
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.3px;
+    }
+
+    /* Floating Scroll-To-Top */
+    .fab-top {
+      position: fixed;
+      bottom: 20px;
+      left: 18px;
+      z-index: 90;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      background: linear-gradient(145deg, #0b192c, #173052);
+      color: #f3dc93;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .fab-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .fab-top:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Sleek Custom Modal (Reset Confirmation) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(5, 10, 20, 0.65);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-overlay.show {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 390px;
+      background: var(--surface);
+      border: 1px solid var(--gold-border);
+      border-radius: 20px;
+      padding: 24px 22px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      animation: cardIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      border-radius: 14px;
+      background: var(--bad-bg);
+      color: var(--bad);
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-title {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .modal-text {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* Responsive Tweaks */
+    @media (max-width: 560px) {
+      .entry-card { padding: 30px 20px 24px; }
+      .entry-title { font-size: 1.55rem; }
+      .top-title { font-size: 0.8rem; }
+      .stat-chip { font-size: 0.66rem; gap: 3px; padding: 3px 4px; }
+      .stat-chip b { font-size: 0.74rem; }
+      .tab-btn { font-size: 0.81rem; padding: 9px 6px; gap: 5px; }
+      .q-card { padding: 15px 14px; }
+      .q-text { font-size: 0.96rem; }
+      .opt-btn { font-size: 0.9rem; padding: 10px 11px; }
+      .summary-content { text-align: center; }
+      .summary-actions { justify-content: center; }
+      .filter-tools-row { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= ENTRY SCREEN ================= -->
+  <section id="entry-screen" aria-label="شاشة بداية الامتحان">
+    <div class="entry-orb orb-1"></div>
+    <div class="entry-orb orb-2"></div>
+
+    <div class="entry-card-frame">
+      <div class="entry-card">
+        <div class="entry-crest" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+
+        <div class="brand-signature">
+          <span class="sig-dot"></span>
+          <span>Eng/ Oufaa</span>
+          <span class="sig-dot"></span>
+        </div>
+
+        <div class="entry-edition">الإصدار الأكاديمي • النيل 2026</div>
+        <h1 class="entry-title">بنك أسئلة مبادئ الإدارة</h1>
+
+        <div class="entry-ornament" aria-hidden="true">
+          <span></span><i></i><span></span>
+        </div>
+
+        <p class="entry-sub">اختبار تفاعلي شامل مع تصحيح فوري وشرح مبسط لكل سؤال</p>
+
+        <div class="entry-stats">
+          <div class="entry-stat">
+            <strong>169</strong>
+            <span>اختياري وصح/غلط</span>
+          </div>
+          <div class="entry-stat">
+            <strong>19</strong>
+            <span>مصطلح علمي</span>
+          </div>
+          <div class="entry-stat">
+            <strong>188</strong>
+            <span>إجمالي الأسئلة</span>
+          </div>
+        </div>
+
+        <button class="start-btn" id="start-btn">
+          <span id="start-btn-text">ابدأ الامتحان الآن</span>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+          </svg>
+        </button>
+
+        <div class="resume-hint" id="resume-hint"></div>
+
+        <div class="entry-footer">
+          <span>إعداد وتصميم</span>
+          <strong>Eng/ Oufaa</strong>
+          <span>• حفظ تلقائي لتقدمك</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXAM INTERFACE ================= -->
+  <div id="exam-app">
+    <header class="top-bar">
+      <div class="top-inner">
+        <div class="top-row-1">
+          <div class="top-brand">
+            <span class="top-logo">Eng/ Oufaa</span>
+            <span class="top-title">مبادئ الإدارة • النيل 2026</span>
+          </div>
+          <div class="top-actions">
+            <button class="icon-btn square" id="home-btn" title="العودة للرئيسية" aria-label="العودة للرئيسية">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </button>
+            <button class="icon-btn square" id="theme-btn" title="تغيير المظهر" aria-label="تغيير المظهر"></button>
+            <button class="icon-btn" id="reset-btn" title="إعادة الاختبار">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1 4 1 10 7 10"/>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+              </svg>
+              <span>إعادة</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-chip"><span class="dot dot-slate"></span>المحلول: <b id="st-solved">0</b>/<span id="st-total">188</span></div>
+          <div class="stat-chip c-pct"><span class="dot dot-gold"></span>النسبة: <b id="st-pct">0%</b></div>
+          <div class="stat-chip c-ok"><span class="dot dot-ok"></span>صح: <b id="st-ok">0</b></div>
+          <div class="stat-chip c-bad"><span class="dot dot-bad"></span>خطأ: <b id="st-bad">0</b></div>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Segmented Section Tabs -->
+      <nav class="tabs-bar" aria-label="أقسام البنك">
+        <button class="tab-btn active" data-tab="q1" id="tab-q1">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 11l3 3L22 4"/>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+          </svg>
+          <span>اختياري وصح/غلط</span>
+          <span class="tab-count">169</span>
+        </button>
+        <button class="tab-btn" data-tab="terms" id="tab-terms">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+            <line x1="7" y1="7" x2="7.01" y2="7"/>
+          </svg>
+          <span>المصطلح العلمي</span>
+          <span class="tab-count">19</span>
+        </button>
+      </nav>
+
+      <!-- Filters & Search Toolbar -->
+      <div class="filter-card" id="filter-bar">
+        <div class="filter-row">
+          <button class="filter-pill active" data-filter="all">الكل <span class="pill-cnt" id="cnt-all">169</span></button>
+          <button class="filter-pill" data-filter="mcq">اختياري <span class="pill-cnt" id="cnt-mcq">131</span></button>
+          <button class="filter-pill" data-filter="tf">صح / غلط <span class="pill-cnt" id="cnt-tf">38</span></button>
+          <button class="filter-pill" data-filter="unsolved">لم يُحل <span class="pill-cnt" id="cnt-unsolved">169</span></button>
+          <button class="filter-pill" data-filter="wrong">الأخطاء <span class="pill-cnt" id="cnt-wrong">0</span></button>
+        </div>
+
+        <div class="filter-tools-row">
+          <div class="search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="text" id="search-input" class="search-input" placeholder="ابحث في السؤال أو اكتب رقم السؤال..." autocomplete="off" />
+            <button type="button" id="search-clear" class="search-clear" aria-label="مسح البحث">✕</button>
+          </div>
+
+          <label class="switch-label" title="إخفاء الأسئلة المكررة حرفياً في البنك للمراجعة السريعة">
+            <input type="checkbox" id="hide-dups" class="switch-input" />
+            <span class="switch-track"></span>
+            <span>إخفاء المكرر</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="results-meta" id="results-meta"></div>
+
+      <!-- Questions List -->
+      <div id="questions-container"></div>
+
+      <!-- Executive Summary Dashboard -->
+      <section class="summary-card" aria-label="ملخص الأداء">
+        <div class="summary-layout">
+          <div class="ring-wrap">
+            <svg class="ring-svg" viewBox="0 0 110 110">
+              <defs>
+                <linearGradient id="ringGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#d4af37"/>
+                  <stop offset="100%" stop-color="#10b981"/>
+                </linearGradient>
+              </defs>
+              <circle class="ring-bg" cx="55" cy="55" r="46"/>
+              <circle class="ring-prog" id="ring-prog" cx="55" cy="55" r="46"/>
+            </svg>
+            <div class="ring-center">
+              <strong id="sum-pct">0%</strong>
+              <span>نسبة الدقة</span>
+            </div>
+          </div>
+
+          <div class="summary-content">
+            <div class="summary-title">ملخص أدائك حتى الآن</div>
+            <div class="summary-grid">
+              <div class="sum-box">
+                <strong id="sum-solved">0/188</strong>
+                <span>المحلول</span>
+              </div>
+              <div class="sum-box">
+                <strong id="sum-ok" style="color:var(--ok)">0</strong>
+                <span>إجابة صحيحة</span>
+              </div>
+              <div class="sum-box">
+                <strong id="sum-bad" style="color:var(--bad)">0</strong>
+                <span>إجابة خاطئة</span>
+              </div>
+            </div>
+            <div class="summary-actions">
+              <button class="btn-exec btn-gold" id="review-wrong-btn">مراجعة الأخطاء فقط</button>
+              <button class="btn-exec btn-ghost" id="reveal-all-terms-btn" style="display:none;">إظهار كل إجابات المصطلحات</button>
+              <button class="btn-exec btn-ghost" id="summary-reset-btn">بدء محاولة جديدة</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        تم التصميم والتطوير بواسطة <span class="brand-ft">Eng/ Oufaa</span> • بنك أسئلة مبادئ الإدارة — النيل 2026
+      </footer>
+    </main>
+  </div>
+
+  <!-- Floating Scroll-to-Top -->
+  <button class="fab-top" id="fab-top" title="الرجوع للأعلى" aria-label="الرجوع للأعلى">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Reset Confirmation Modal -->
+  <div class="modal-overlay" id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 4 1 10 7 10"/>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+        </svg>
+      </div>
+      <h2 class="modal-title" id="modal-title">إعادة الامتحان من البداية؟</h2>
+      <p class="modal-text">سيتم مسح جميع إجاباتك المحفوظة حالياً والبدء بنتيجة جديدة صفر.</p>
+      <div class="modal-actions">
+        <button class="btn-exec btn-danger" id="confirm-reset-btn">نعم، امسح الكل</button>
+        <button class="btn-exec btn-ghost" id="cancel-reset-btn">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const Q_DATA = [{"n": 1, "t": "tf", "q": "تختلف وظائف الإدارة عن وظائف المنظمة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "وظائف الإدارة (التخطيط، التنظيم، التوجيه، الرقابة) تختلف عن وظائف المنظمة (الإنتاج، التسويق، التمويل، الموارد البشرية/المشتريات).", "f": "", "d": null}, {"n": 2, "t": "mcq", "q": "الوظيفة الأولى من وظائف الإدارة:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 0, "e": "الترتيب الأساسي لوظائف الإدارة يبدأ دائماً بالتخطيط لتحديد الأهداف والطريق للوصول إليها.", "f": "", "d": null}, {"n": 3, "t": "mcq", "q": "وضع الرجل المناسب في المكان المناسب تُعرف باسم:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 1, "e": "التنظيم يشمل تحديد الأنشطة وتوزيع المهام ووضع الشخص المناسب في الوظيفة المناسبة.", "f": "", "d": null}, {"n": 4, "t": "mcq", "q": "وظيفة إرشاد وتوجيه المرؤوسين وإصدار الأوامر إليهم وترغيبهم في العمل تُعرف باسم:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 2, "e": "التوجيه يركز على قيادة المرؤوسين وإرشادهم وتحفيزهم والتواصل معهم لتنفيذ المهام.", "f": "", "d": null}, {"n": 5, "t": "tf", "q": "الإدارة العامة ليس لها ارتباط مباشر بالسياسة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الإدارة العامة ترتبط ارتباطاً مباشراً بالسياسة العامة للدولة لأنها تنفذ سياسات الحكومة (عكس إدارة الأعمال).", "f": "", "d": null}, {"n": 6, "t": "tf", "q": "الإدارة العامة أكبر حجماً من الإدارة الخاصة من حيث عدد العاملين والإدارات.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "الأجهزة والوزارات الحكومية (الإدارة العامة) أوسع نطاقاً وأكثر عدداً في الموظفين والإدارات مقارنة بالمنشآت الخاصة.", "f": "", "d": null}, {"n": 7, "t": "mcq", "q": "يقضون الجزء الأكبر من وقتهم في عمليات التخطيط والتنظيم:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 1, "e": "الإدارة العليا تهتم بالرؤية والاستراتيجية والخطط طويلة الأجل والهيكل العام، لذا تستهلك معظم وقتها في التخطيط والتنظيم.", "f": "", "d": null}, {"n": 8, "t": "mcq", "q": "ينفقون الجزء الأكبر من وقتهم في عمليات التوجيه والرقابة:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 0, "e": "الإدارة الدنيا (التشغيلية/الإشرافية) تحتك مباشرة بالعاملين في التنفيذ اليومي، فتقضي أغلب وقتها في التوجيه والرقابة.", "f": "", "d": null}, {"n": 9, "t": "tf", "q": "يطلق على نظرية الإدارة الموقفية مصطلح نظرية الظروف.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "تُسمى النظرية الموقفية أيضاً بنظرية الظروف لأنها تؤكد أن أسلوب الإدارة الأمثل يتغير حسب الموقف والظروف.", "f": "", "d": null}, {"n": 10, "t": "mcq", "q": "نقطة الانطلاق للتخطيط حيث تنبع منها كافة عناصره:", "o": ["السياسات", "الأهداف", "البرامج", "الإجراءات"], "a": 1, "e": "التخطيط يبدأ بتحديد الأهداف أولاً، ومنها تتفرع السياسات والبرامج والإجراءات.", "f": "", "d": null}, {"n": 11, "t": "tf", "q": "لا توجد لا مركزية مطلقة أو مركزية مطلقة، فلابد من الجمع بينهما.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "لا يمكن لأي منظمة الاعتماد الكامل على المركزية المطلقة أو اللامركزية المطلقة، بل يُجمع بينهما حسب طبيعة العمل.", "f": "", "d": null}, {"n": 12, "t": "mcq", "q": "الأدلة والكتيبات، المذكرات، الأوامر والتعليمات، الخطابات، كلها أمثلة للاتصالات:", "o": ["الاتصالات المكتوبة", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 0, "e": "كلها مستندات ورسائل مدوّنة على ورق أو إلكترونياً، لذلك تُصنف كاتصالات مكتوبة.", "f": "", "d": null}, {"n": 13, "t": "mcq", "q": "تشير ......... إلى قيام أجهزة رقابية مستقلة عن المنظمة بالرقابة على أعمالها.", "o": ["الرقابة الخارجية", "الرقابة الداخلية", "الرقابة القبلية", "الرقابة المستندية"], "a": 0, "e": "طالما الجهة الرقابية مستقلة وخارج الهيكل التنظيمي للمنشأة فهي رقابة خارجية.", "f": "", "d": null}, {"n": 14, "t": "tf", "q": "الرقابة القبلية هي تلك التي تتم عن طريق متابعة الأعمال وحصرها ومقارنتها بالمعايير المرسومة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الرقابة القبلية (الوقائية) تتم قبل بدء التنفيذ لمنع الخطأ، أما متابعة الأعمال ومقارنتها بالمعايير فهي رقابة أثناء التنفيذ أو بعدية.", "f": "", "d": null}, {"n": 15, "t": "mcq", "q": "تشير ......... إلى تلك التي تقوم بها المجالس النيابية والبرلمانات.", "o": ["الرقابة الخارجية", "الرقابة الشعبية", "الرقابة القضائية", "الرقابة التشريعية"], "a": 3, "e": "الرقابة التي يمارسها البرلمان ومجلس النواب تُسمى الرقابة التشريعية (البرلمانية).", "f": "", "d": null}, {"n": 16, "t": "mcq", "q": "تشير ......... إلى تلك التي تمارسها المحاكم والنيابة الإدارية ومجلس الدولة.", "o": ["الرقابة الخارجية", "الرقابة الشعبية", "الرقابة القضائية", "الرقابة التشريعية"], "a": 2, "e": "المحاكم والهيئات القضائية ومجلس الدولة تمثل الرقابة القضائية.", "f": "", "d": null}, {"n": 17, "t": "mcq", "q": "التقييم بغض النظر عن نتائج الأداء الفعلية للعاملين لأسباب نفسية أو اجتماعية أو دينية أو سياسية أو عمرية أو نوعية:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 2, "e": "إدخال الأهواء الشخصية أو الدينية أو الاجتماعية أو النوعية بعيداً عن الأداء الفعلي هو خطأ التحيز.", "f": "", "d": null}, {"n": 18, "t": "mcq", "q": "يطلق مصطلح .......... على المعتقدات والتوقعات والقيم المشتركة فيما بين أعضاء المنظمة.", "o": ["الثقافة التنظيمية", "الهيكل التنظيمي", "السلوك التنظيمي", "التهكم التنظيمي"], "a": 0, "e": "الثقافة التنظيمية هي القيم والمعتقدات والتوقعات المشتركة التي تحكم سلوك العاملين داخل المنظمة.", "f": "", "d": null}, {"n": 19, "t": "mcq", "q": "يشير مصطلح .............. إلى الطموح الذي تريد المنظمة تحقيقه في المستقبل.", "o": ["الرسالة", "الرؤية", "القيم", "الأهداف التفصيلية"], "a": 1, "e": "الرؤية (Vision) تصف الصورة المستقبلية والطموح الذي تسعى المنظمة للوصول إليه.", "f": "", "d": null}, {"n": 20, "t": "mcq", "q": "الغاية الفريدة التي تميز المنشأة عن باقي المنشآت الأخرى تُعرف باسم:", "o": ["الرسالة", "الرؤية", "الغايات", "الأهداف"], "a": 0, "e": "الرسالة (Mission) توضح سبب وجود المنظمة والغاية الفريدة التي تميزها عن غيرها.", "f": "", "d": null}, {"n": 21, "t": "mcq", "q": "التأثر بصفة وحيدة في المرؤوس بدرجة تجعله يعممها على باقي المرؤوسين:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 1, "e": "الإجابة المعتمدة في البنك (ومُسطّر تحتها) هي «التعميم». ملحوظة: تقييم كل جوانب الموظف من صفة واحدة فيه يُسمى عادةً تأثير الهالة، وتعميمها على غيره يُسمى التعميم.", "f": "note", "d": null}, {"n": 22, "t": "mcq", "q": "إصدار القائد الأوامر وإمداد المرؤوسين بكل ما يحفزهم يُعرف باسم الدور:", "o": ["الإنساني", "التنظيمي", "الاجتماعي", "لا توجد إجابة"], "a": 1, "e": "الدور التنظيمي يتعلق بإصدار التوجيهات والأوامر وتنظيم العمل وتحفيز الأفراد لتحقيق الأهداف.", "f": "", "d": null}, {"n": 23, "t": "mcq", "q": "تنمية القائد لروح التعاون الاختياري بين العاملين عن طريق الاتصال الفعال يُعرف باسم الدور:", "o": ["الإنساني", "التنظيمي", "الاجتماعي", "لا توجد إجابة"], "a": 0, "e": "الدور الإنساني يركز على العلاقات والاتصال الفعال وتنمية روح الفريق والتعاون بين العاملين.", "f": "", "d": null}, {"n": 24, "t": "mcq", "q": "مجموعة من الكلمات أو الحروف أو الأرقام أو مزيج من هؤلاء جميعاً تُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 1, "e": "الاسم التجاري هو الجزء المقروء/المنطوق (كلمات أو حروف أو أرقام)، بعكس العلامة التجارية التي قد تكون رمزاً أو شكلاً.", "f": "", "d": null}, {"n": 25, "t": "mcq", "q": "الرمز أو الشكل الذي يختاره المنتج حتى يسهل معرفته بمجرد النظر يُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 0, "e": "العلامة التجارية تشمل الشعار أو الرمز أو التصميم المميز الذي يُعرف بمجرد النظر.", "f": "", "d": null}, {"n": 26, "t": "mcq", "q": "تقييم قائم على تخمينات وتوقعات من المديرين عن أداء سابق للمرؤوسين:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 3, "e": "الإجابة المحددة في البنك هي «خطأ الانطباع الأول» (الاعتماد على صورة أو توقعات سابقة وتخمينات بدلاً من قياس الأداء الحالي الفعلي).", "f": "", "d": null}, {"n": 27, "t": "mcq", "q": "فعل الأشياء الصحيحة بطريقة صحيحة في الوقت المناسب يقصد بها:", "o": ["الفاعلية", "الكفاءة", "الإنتاجية", "لا شيء مما سبق"], "a": 0, "e": "الإجابة المعتمدة في البنك هي «الفاعلية». للتفريق السريع: فعل الأشياء الصحيحة = الفاعلية، فعل الأشياء بطريقة صحيحة = الكفاءة.", "f": "note", "d": null}, {"n": 28, "t": "mcq", "q": "ينفقون الجزء الأكبر من وقتهم في عمليات التوجيه والرقابة:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 0, "e": "مديرو الإدارة الدنيا (الإشرافية) يشرفون مباشرة على التنفيذ اليومي للعاملين فيركزون على التوجيه والرقابة.", "f": "", "d": 8}, {"n": 29, "t": "mcq", "q": "وظيفة تهدف إلى توضيح طبيعة العلاقات بين كل من الأعمال والأفراد:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 1, "e": "التنظيم يحدد المهام والسلطات ويرسم العلاقات بين الوظائف والأفراد داخل الهيكل التنظيمي.", "f": "", "d": null}, {"n": 30, "t": "mcq", "q": "سياسات لا تتوافر أمام صانعيها أية معلومات عن الموقف أو حالة معينة:", "o": ["التأكد التام", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 2, "e": "حالة عدم التأكد تعني غياب المعلومات أو عدم القدرة على تحديد احتمالات حدوث النتائج.", "f": "", "d": null}, {"n": 31, "t": "mcq", "q": "سياسات لا تتوافر أمام صانعيها كل المعلومات (تتوافر بعض المعلومات) عن الموقف أو حالة معينة:", "o": ["التأكد التام", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 1, "e": "في حالة المخاطرة تتوافر معلومات جزئية يمكن من خلالها تقدير احتمالات النتائج لكنها غير مؤكدة 100%.", "f": "", "d": null}, {"n": 32, "t": "mcq", "q": "وظيفتان متعلقتان بالتنفيذ لتحقيق الأهداف المرغوبة هما:", "o": ["التخطيط، التنظيم", "التوجيه، الرقابة", "التخطيط، الرقابة", "التوجيه، التنظيم"], "a": 1, "e": "التخطيط والتنظيم يسبقان التنفيذ، بينما التوجيه والرقابة مرتبطان بمرحلة التنفيذ الفعلي ومتابعته.", "f": "", "d": null}, {"n": 33, "t": "mcq", "q": "هي تلك السياسات التي تتوافر أمام صانعيها معلومات كافية كاملة عن الموقف المعين:", "o": ["التأكد", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 0, "e": "حالة التأكد التام تعني توفر كافة المعلومات الكاملة والدقيقة ومعرفة النتائج مسبقاً.", "f": "", "d": null}, {"n": 34, "t": "mcq", "q": "يقصد بمستوى نضج المرؤوسين:", "o": ["القدرة - الرغبة", "القدرة × الرغبة", "القدرة + الرغبة", "القدرة ÷ الرغبة"], "a": 1, "e": "علاقة ضرب (القدرة × الرغبة) لأن انعدام أي منهما (صفر) يعني انعدام الجاهزية والنضج الفعلي لإنجاز المهمة.", "f": "", "d": null}, {"n": 35, "t": "mcq", "q": "التعهد والالتزام بإنجاز الأعمال والوصول إلى بعض النتائج يقصد به:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 2, "e": "المسئولية هي الالتزام بأداء المهام وتحقيق النتائج المطلوبة، أما السلطة فهي حق إصدار الأوامر.", "f": "", "d": null}, {"n": 36, "t": "mcq", "q": "عمل الأشياء الصحيحة يقصد به:", "o": ["الإدارة", "المدير", "الكفاءة", "الفاعلية"], "a": 3, "e": "الفاعلية تعني (عمل الأشياء الصحيحة) أي تحقيق الأهداف المخطط لها.", "f": "", "d": null}, {"n": 37, "t": "mcq", "q": "الخطوات التفصيلية للطريقة التي يتم بها تنفيذ الأعمال الروتينية مقدماً تُعرف باسم:", "o": ["السياسات", "الأهداف", "البرامج", "الإجراءات"], "a": 3, "e": "الإجراءات هي سلسلة الخطوات التفصيلية المتتابعة لتنفيذ عمل روتيني متكرر.", "f": "", "d": null}, {"n": 38, "t": "mcq", "q": "يمكن زيادة عنصر القدرة لدى العامل من خلال ما يلي ما عدا:", "o": ["التعليم", "الحافز", "التدريب", "الخبرة"], "a": 1, "e": "التعليم والتدريب والخبرة تزيد «القدرة» (Ability)، أما الحافز فيزيد «الرغبة» والدافعية للعمل.", "f": "", "d": null}, {"n": 39, "t": "mcq", "q": "الوظيفة الأخيرة من وظائف الإدارة:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 3, "e": "الرقابة هي الوظيفة الرابعة والأخيرة في العملية الإدارية للتأكد من تحقق الخطط.", "f": "", "d": null}, {"n": 40, "t": "mcq", "q": "يقضون الجزء الأكبر من وقتهم في عمليات التخطيط والتنظيم:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 1, "e": "مديرو الإدارة العليا يتولون القرارات الاستراتيجية ووضع الأهداف والهيكل، لذا يغلب عليهم التخطيط والتنظيم.", "f": "", "d": 7}, {"n": 41, "t": "mcq", "q": "سياسات لا تتوافر أمام صانعيها أية معلومات عن الموقف أو حالة معينة:", "o": ["التأكد التام", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 2, "e": "غياب المعلومات تماماً عن الموقف يضع متخذ القرار في حالة «عدم التأكد».", "f": "", "d": 30}, {"n": 42, "t": "mcq", "q": "عمل الأشياء بالطريقة الصحيحة يقصد به:", "o": ["الإدارة", "المدير", "الكفاءة", "الفاعلية"], "a": 2, "e": "الكفاءة (Efficiency) تعني عمل الأشياء بالطريقة الصحيحة أي الاستغلال الأمثل للموارد بأقل تكلفة ووقت.", "f": "", "d": null}, {"n": 43, "t": "mcq", "q": "حق في إصدار الأوامر إلى الأفراد الآخرين يقصد به:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 0, "e": "السلطة هي الحق الرسمي المكتسب من الوظيفة في إصدار الأوامر واتخاذ القرارات.", "f": "", "d": null}, {"n": 44, "t": "mcq", "q": "الوظيفتان السابقتان للقيام بالتنفيذ هما:", "o": ["التخطيط، التنظيم", "التوجيه، الرقابة", "التخطيط، الرقابة", "التوجيه، التنظيم"], "a": 0, "e": "نخطط وننظم قبل أن نبدأ التنفيذ الفعلي (الذي يشمل التوجيه والرقابة).", "f": "", "d": null}, {"n": 45, "t": "mcq", "q": "رابع مراحل عملية صنع القرارات تُعرف باسم:", "o": ["تحديد البدائل", "تقييم البدائل", "جمع المعلومات", "تشخيص المشكلة"], "a": 1, "e": "الترتيب حسب البنك: (1) تشخيص المشكلة ← (2) جمع المعلومات ← (3) تحديد البدائل ← (4) تقييم البدائل.", "f": "", "d": null}, {"n": 46, "t": "mcq", "q": "وظيفة تحدد مواطن الخطأ والعمل على تلافي أسبابها باتخاذ الإجراءات التصحيحية المناسبة تُعرف باسم:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 3, "e": "اكتشاف الانحرافات والأخطاء وتصحيحها هو صميم وظيفة الرقابة.", "f": "", "d": null}, {"n": 47, "t": "mcq", "q": "الالتزام بإنجاز أعمال محددة بأقصى كفاءة ممكنة يقصد بها:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 2, "e": "الالتزام والتعهد بإنجاز العمل الموكل بأفضل صورة يمثل «المسئولية».", "f": "", "d": null}, {"n": 48, "t": "mcq", "q": "تعتبر بمثابة خط الاتصال المباشر بمواقع العمل الفعلية:", "o": ["مستوى الإدارة الدنيا", "مستوى الإدارة العليا", "مستوى الإدارة الوسطى", "كل ما سبق"], "a": 0, "e": "الإدارة الدنيا (الإشرافية) هي الأقرب للعمال وخطوط الإنتاج والعمل الفعلي اليومي.", "f": "", "d": null}, {"n": 49, "t": "mcq", "q": "تتمثل الوظائف الأساسية للإدارة في:", "o": ["التخطيط، التنظيم، التوجيه، الرقابة", "التخطيط، التنظيم، الكفاءة، الرقابة", "التخطيط، التنظيم، الفاعلية، الرقابة", "التخطيط، الإنتاج، التسويق، الرقابة"], "a": 0, "e": "وظائف الإدارة الأربع الثابتة هي: التخطيط، التنظيم، التوجيه، الرقابة.", "f": "", "d": null}, {"n": 50, "t": "mcq", "q": "تسعى هذه الوظيفة إلى التثبت من دقة الاتجاه نحو الهدف وتتأكد من صحة المسار إليه:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 3, "e": "التأكد من أن المسار يسير فعلاً نحو الهدف وتصحيح أي انحراف هي وظيفة الرقابة.", "f": "", "d": null}, {"n": 51, "t": "mcq", "q": "التركيز على الأهداف والسياسات العامة والاهتمام بالتخطيط الطويل الأجل يظهر في:", "o": ["مستوى الإدارة الدنيا", "مستوى الإدارة العليا", "مستوى الإدارة الوسطى", "كل ما سبق"], "a": 1, "e": "الخطط طويلة الأجل والسياسات العامة من مسؤوليات الإدارة العليا.", "f": "", "d": null}, {"n": 52, "t": "tf", "q": "يمكن تفويض السلطة ولا يمكن تفويض المسئولية.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "القاعدة الإدارية الشهيرة: المدير يفوض السلطة لمرؤوسه لإنجاز العمل، لكنه يظل مسئولاً أمام رؤسائه عن النتيجة.", "f": "", "d": null}, {"n": 53, "t": "tf", "q": "القائد والمدير مصطلحين لمعنى واحد.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ المدير يستمد نفوذه من منصبه الرسمي، أما القائد فيستمد نفوذه من شخصيته وتأثيره وإعجاب الآخرين به.", "f": "", "d": null}, {"n": 54, "t": "tf", "q": "يمكن إتمام عملية الرقابة بدون تخطيط.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الرقابة تقارن الأداء الفعلي بالمعايير والخطط الموضوعة مسبقاً، فبدون تخطيط لا توجد معايير للرقابة.", "f": "", "d": null}, {"n": 55, "t": "tf", "q": "الكفاءة مرتبطة بالأهداف المرغوبة بينما الفاعلية مرتبطة بالاستخدام.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة لأن العلاقة معكوسة: الكفاءة مرتبطة بحسن استخدام الموارد، والفاعلية مرتبطة بتحقيق الأهداف المرغوبة.", "f": "", "d": null}, {"n": 56, "t": "tf", "q": "لا توجد طريقة واحدة مثلى يمكن استخدامها في جميع المواقف.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "ده المبدأ الأساسي لنظرية الإدارة الموقفية؛ كل موقف وظرف يحتاج أسلوب الإدارة الأنسب له.", "f": "", "d": null}, {"n": 57, "t": "tf", "q": "تختلف وظائف المدير عن وظائف الإدارة، فكلاهما لا يؤدي لنفس المعنى.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "الإجابة المعتمدة في البنك (ومُسطّر تحتها) هي «عبارة صحيحة» (للتمييز بين أدوار ومهارات المدير ووظائف العملية الإدارية ذاتها).", "f": "", "d": null}, {"n": 58, "t": "tf", "q": "لا يشترط في الهدف الجيد توافر إطار زمني محدد لإنجازه.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ من شروط الهدف الذكي الجيد (SMART) أن يكون محدداً بإطار زمني واضح (Time-bound).", "f": "", "d": null}, {"n": 59, "t": "tf", "q": "القائد والمدير مصطلحين لمعنى واحد.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ القيادة تعتمد على التأثير الشخصي، والإدارة تعتمد على السلطة الرسمية للمنصب.", "f": "", "d": 53}, {"n": 60, "t": "tf", "q": "المهارة الإنسانية هي قدرة المدير على فهم طبيعة العمل المسئول عنه.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ فهم طبيعة العمل نفسه يُسمى «المهارة الفنية»، أما المهارة الإنسانية فهي القدرة على التعامل مع الناس والتواصل معهم.", "f": "", "d": null}, {"n": 61, "t": "tf", "q": "العلم والفن جانبان متضادان في مجال الإدارة ومن الصعب أن يجتمعا سوياً.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الإدارة علمٌ وفنٌ معاً يكمل كل منهما الآخر (العلم بالقواعد والنظريات، والفن في تطبيقها بحكمة ومهارة).", "f": "", "d": null}, {"n": 62, "t": "tf", "q": "لا يمكن إتمام عملية الرقابة بدون تخطيط.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ التخطيط يضع المعايير والأهداف التي تقيس الرقابة الأداء الفعلي بناءً عليها.", "f": "", "d": null}, {"n": 63, "t": "tf", "q": "الكفاءة مرتبطة بالاستخدام بينما الفاعلية مرتبطة بالأهداف المرغوبة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ الكفاءة = حسن استخدام الموارد (أقل مدخلات لأعلى مخرجات)، والفاعلية = تحقيق الأهداف المرغوبة.", "f": "", "d": null}, {"n": 64, "t": "tf", "q": "الإدارة إقليمية المبادئ عالمية التطبيق.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة لأن العكس هو الصحيح (راجع س115): المبادئ عالمية ثابتة، لكن التطبيق هو الذي يختلف إقليمياً حسب بيئة كل بلد.", "f": "", "d": null}, {"n": 65, "t": "mcq", "q": "من خصائص القرار الإستراتيجي:", "o": ["قرار مركزي", "قرار طويل الأجل", "قليل نسبياً", "كل ما سبق"], "a": 3, "e": "القرار الاستراتيجي يصدر من الإدارة العليا (مركزي)، ويغطي مدى زمنياً طويلاً، ولا يتكرر كثيراً (قليل نسبياً).", "f": "", "d": null}, {"n": 66, "t": "mcq", "q": "القرارات التي ترتبط بالأنشطة الروتينية أو الأسبوعية تُعرف باسم:", "o": ["قرارات غير مبرمجة", "قرارات إستراتيجية", "قرارات تكتيكية", "قرارات تشغيلية"], "a": 3, "e": "القرارات التشغيلية تختص بالمهام اليومية والأسبوعية المتكررة والروتينية.", "f": "", "d": null}, {"n": 67, "t": "mcq", "q": "أكثر ظروف صنع القرار شيوعاً:", "o": ["الغموض", "المخاطرة", "التأكد", "عدم التأكد"], "a": 1, "e": "في الواقع العملي نادراً ما تتوفر معلومات 100% أو تنعدم 100%، لذا تُعد «المخاطرة» هي الحالة الأكثر شيوعاً.", "f": "", "d": null}, {"n": 68, "t": "tf", "q": "لا تختلف وظائف الإدارة عن وظائف المنظمة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ وظائف الإدارة (تخطيط، تنظيم، توجيه، رقابة) تختلف عن وظائف المنظمة (إنتاج، تسويق، مشتريات، مالية).", "f": "", "d": null}, {"n": 69, "t": "mcq", "q": "الوظيفة الأخيرة من وظائف الإدارة:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 3, "e": "الرقابة دائماً هي الحلقة الأخيرة في العملية الإدارية (تخطيط ← تنظيم ← توجيه ← رقابة).", "f": "", "d": 39}, {"n": 70, "t": "tf", "q": "إدارة الأعمال ليس لها ارتباط مباشر بالسياسة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ إدارة الأعمال (القطاع الخاص) هدفها الربح ولا ترتبط مباشرة بالسياسة العامة مثل الإدارة العامة.", "f": "", "d": null}, {"n": 71, "t": "mcq", "q": "يقضون الجزء الأكبر من وقتهم في عمليات التخطيط والتنظيم:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 1, "e": "الإدارة العليا تركز على التخطيط الاستراتيجي وبناء الهيكل التنظيمي.", "f": "", "d": 7}, {"n": 72, "t": "mcq", "q": "نقطة الانطلاق للتخطيط حيث تنبع منها كافة عناصره:", "o": ["السياسات", "الأهداف", "البرامج", "الإجراءات"], "a": 1, "e": "دون تحديد الهدف أولاً لا يمكن وضع سياسات أو برامج أو إجراءات.", "f": "", "d": 10}, {"n": 73, "t": "mcq", "q": "الأدلة والكتيبات، المذكرات، الأوامر والتعليمات، الخطابات، كلها أمثلة للاتصالات:", "o": ["الاتصالات المكتوبة", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 0, "e": "كلها أمثلة كلاسيكية لوسائل الاتصال المكتوبة الرسمية داخل المنظمات.", "f": "", "d": 12}, {"n": 74, "t": "mcq", "q": "تشير ......... إلى تلك التي يقوم بها مجلس النواب.", "o": ["الرقابة الخارجية", "الرقابة الشعبية", "الرقابة القضائية", "الرقابة التشريعية"], "a": 3, "e": "مجلس النواب/البرلمان يمارس الرقابة التشريعية.", "f": "", "d": null}, {"n": 75, "t": "mcq", "q": "التأثر بصفة وحيدة في المرؤوس بدرجة تجعله يعممها على باقي المرؤوسين:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 1, "e": "الإجابة المعتمدة في البنك (ومُسطّر تحتها) هي «التعميم». ملحوظة: تأثير الهالة يخص تعميم صفة واحدة على كل صفات نفس الموظف.", "f": "note", "d": 21}, {"n": 76, "t": "mcq", "q": "تنمية القائد لروح التعاون الاختياري بين العاملين عن طريق الاتصال الفعال يُعرف باسم الدور:", "o": ["الإنساني", "التنظيمي", "الاجتماعي", "لا توجد إجابة"], "a": 0, "e": "تعزيز التعاون وروح الفريق والتواصل الإيجابي هو الدور الإنساني للقائد.", "f": "", "d": 23}, {"n": 77, "t": "mcq", "q": "الرمز أو الشكل الذي يختاره المنتج حتى يسهل معرفته بمجرد النظر يُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 0, "e": "العلامة التجارية هي الشكل أو الرمز البصري المميز للمنتج.", "f": "", "d": 25}, {"n": 78, "t": "mcq", "q": "سياسات لا تتوافر أمام صانعيها أية معلومات عن الموقف أو حالة معينة:", "o": ["التأكد التام", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 2, "e": "انعدام المعلومات عن الموقف والنتائج يُسمى حالة «عدم التأكد».", "f": "", "d": 30}, {"n": 79, "t": "mcq", "q": "الاتصالات التي تتم بين العاملين في مستوى إداري واحد، بهدف التنسيق والاستفادة من خبرات الزملاء:", "o": ["الاتصالات الأفقية", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 0, "e": "الاتصال بين زملاء أو مديرين في نفس المستوى الإداري يُسمى اتصالاً أفقياً.", "f": "", "d": null}, {"n": 80, "t": "mcq", "q": "تتمثل الخطوة الثالثة من خطوات الرقابة في:", "o": ["وضع وإعداد المعايير", "متابعة الأداء وقياسه", "مقارنة الأداء الفعلي بالمعايير", "اتخاذ الإجراءات التصحيحية"], "a": 2, "e": "خطوات الرقابة بالترتيب: (1) إعداد المعايير ← (2) قياس الأداء ← (3) مقارنة الأداء الفعلي بالمعايير ← (4) اتخاذ الإجراء التصحيحي.", "f": "", "d": null}, {"n": 81, "t": "mcq", "q": "يشير تحليل البيئة الداخلية للمنظمة إلى تحليل ..............", "o": ["الفرص والتهديدات", "نقاط القوة والضعف", "سياسات المنافسين", "الحصة السوقية"], "a": 1, "e": "في تحليل SWOT: البيئة الداخلية = نقاط القوة والضعف (S & W)، أما الخارجية = الفرص والتهديدات (O & T).", "f": "", "d": null}, {"n": 82, "t": "mcq", "q": "يقصد بمستوى نضج المرؤوسين:", "o": ["القدرة - الرغبة", "القدرة × الرغبة", "القدرة + الرغبة", "القدرة ÷ الرغبة"], "a": 1, "e": "النضج = القدرة × الرغبة (علاقة ضرب متكاملة بين المهارة والدافعية).", "f": "", "d": 34}, {"n": 83, "t": "mcq", "q": "القرارات التي تتخذ عن طريق الإدارة العليا وترتبط بالخطط طويلة الأجل، ومرتبطة دائماً بالمستقبل:", "o": ["قرارات متكررة", "القرارات الإستراتيجية", "القرارات التكتيكية", "القرارات التشغيلية"], "a": 1, "e": "كل ما يرتبط بالإدارة العليا والخطط المستقبلية طويلة الأجل هو قرار استراتيجي.", "f": "", "d": null}, {"n": 84, "t": "mcq", "q": "عمل الأشياء بالطريقة الصحيحة يقصد به:", "o": ["الإدارة", "المدير", "الكفاءة", "الفاعلية"], "a": 2, "e": "الكفاءة تركز على «طريقة العمل» وحسن استغلال الموارد بأقل فاقد.", "f": "", "d": 42}, {"n": 85, "t": "tf", "q": "يعكس تركيز السلطة مفهوم المركزية، بينما يعكس تشتيت وتوزيع السلطة مبدأ اللامركزية.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ المركزية تجمع السلطة في القمة، واللامركزية توزعها على المستويات الأدنى.", "f": "", "d": null}, {"n": 86, "t": "mcq", "q": "من خصائص الإدارة ما يلي ما عدا:", "o": ["نشاط إنساني", "مبادئها تتسم بالعمومية", "نشاط مستمر", "نشاط فردي"], "a": 3, "e": "الإدارة نشاط جماعي وتعاوني يتم من خلال الآخرين وليس نشاطاً فردياً.", "f": "", "d": null}, {"n": 87, "t": "mcq", "q": "حق في إصدار الأوامر إلى الأفراد الآخرين يقصد به:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 0, "e": "ملحوظة: هذا السؤال لم يُسطّر تحته سهواً في ملف الـ PDF الأصلي، وهو تكرار مطابق للسؤال رقم 43 وإجابته الصحيحة هي «السلطة».", "f": "no_underline", "d": 43}, {"n": 88, "t": "tf", "q": "يمكن تفويض المسئولية ولا يمكن تفويض السلطة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة لأن العكس هو الصحيح: يمكن تفويض السلطة ولا يمكن تفويض المسئولية.", "f": "", "d": null}, {"n": 89, "t": "mcq", "q": "الوظيفتان السابقتان للقيام بالتنفيذ هما:", "o": ["التخطيط، التنظيم", "التوجيه، الرقابة", "التخطيط، الرقابة", "التوجيه، التنظيم"], "a": 0, "e": "التخطيط والتنظيم هما مرحلة الإعداد التي تسبق التنفيذ الفعلي.", "f": "", "d": 44}, {"n": 90, "t": "mcq", "q": "رابع مراحل عملية صنع القرارات تُعرف باسم:", "o": ["تحديد البدائل", "تقييم البدائل", "جمع المعلومات", "تشخيص المشكلة"], "a": 1, "e": "المرحلة الرابعة في خطوات صنع القرار حسب البنك هي «تقييم البدائل» بعد تحديدها.", "f": "", "d": 45}, {"n": 91, "t": "mcq", "q": "تلقي الموظف الأوامر والتعليمات من رئيس واحد داخل المنظمة تُعرف باسم:", "o": ["وحدة الأمر", "وحدة الاتجاه", "وحدة الهدف", "الاحتراف الإداري"], "a": 0, "e": "مبدأ وحدة الأمر (لهنري فايول) يعني أن يكون للموظف رئيس مباشر واحد فقط لتجنب تضارب الأوامر.", "f": "", "d": null}, {"n": 92, "t": "mcq", "q": "تحظى وظيفتي التخطيط والتنظيم بأهمية نسبية أكبر في:", "o": ["مستوى الإدارة الدنيا", "مستوى الإدارة العليا", "مستوى الإدارة الوسطى", "كل ما سبق"], "a": 1, "e": "كلما ارتفعنا نحو الإدارة العليا زاد التركيز على التخطيط والتنظيم مقارنة بالتوجيه المباشر.", "f": "", "d": null}, {"n": 93, "t": "mcq", "q": "وظيفة تحدد مواطن الخطأ والعمل على تلافي أسبابها باتخاذ الإجراءات التصحيحية المناسبة تُعرف باسم:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 3, "e": "وظيفة الرقابة تكشف الأخطاء وتحلل أسبابها وتصحح المسار.", "f": "", "d": 46}, {"n": 94, "t": "mcq", "q": "الخطوات التفصيلية للطريقة التي يتم بها تنفيذ الأعمال الروتينية مقدماً تُعرف باسم:", "o": ["السياسات", "الأهداف", "البرامج", "الإجراءات"], "a": 3, "e": "الإجراءات توضح خطوات تنفيذ العمل الروتيني خطوة بخطوة.", "f": "", "d": 37}, {"n": 95, "t": "mcq", "q": "نمط قيادة يهتم بالعاملين إلى أقصى درجة، بينما يكون اهتمامه بالعمل عند الحد الأدنى:", "o": ["النمط المنفصل", "النمط الموجه", "النمط المرتبط", "النمط المتكامل"], "a": 2, "e": "النمط المرتبط (Related): اهتمام عالٍ بالعاملين والعلاقات ومنخفض بالعمل والإنتاجية.", "f": "", "d": null}, {"n": 96, "t": "mcq", "q": "الرقابة الوقائية يطلق عليها مصطلح:", "o": ["الرقابة الخارجية", "الرقابة الداخلية", "الرقابة القبلية", "الرقابة البعدية"], "a": 2, "e": "الرقابة القبلية تُسمى وقائية لأنها تمنع وقوع الخطأ قبل حدوث العمل.", "f": "", "d": null}, {"n": 97, "t": "mcq", "q": "الالتزام بإنجاز أعمال محددة بأقصى كفاءة ممكنة يقصد بها:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 2, "e": "المسئولية هي الالتزام الشخصي بإنجاز المهام المسندة إلى الفرد.", "f": "", "d": 47}, {"n": 98, "t": "mcq", "q": "يمكن زيادة عنصر القدرة لدى العامل من خلال ما يلي ما عدا:", "o": ["التعليم", "الحافز", "التدريب", "الخبرة"], "a": 1, "e": "الحافز ينمي الرغبة والدافعية، بينما التعليم والتدريب والخبرة تنمي القدرة.", "f": "", "d": 38}, {"n": 99, "t": "mcq", "q": "القوة المرتبطة بالقدرة على تقديم شيء ذي قيمة للمرؤوسين تُعرف باسم:", "o": ["القوة المرجعية", "قوة الخبرة", "قوة المكافأة", "لا شيء مما سبق"], "a": 2, "e": "قوة المكافأة تقوم على امتلاك القائد القدرة على منح مزايا أو حوافز ذات قيمة لمن ينجز.", "f": "", "d": null}, {"n": 100, "t": "mcq", "q": "القوة التي أساسها ما يمتلكه القائد من معارف ومهارات وقدرات متخصصة تجعله في مركز مرموق أمام مرؤوسيه تُعرف باسم:", "o": ["القوة الشرعية", "قوة الخبرة", "قوة الإعجاب", "القوة المرجعية"], "a": 1, "e": "قوة الخبرة مصدرها العلم والمعرفة والمهارة المتخصصة التي يتفوق بها القائد.", "f": "", "d": null}, {"n": 101, "t": "mcq", "q": "حق الشخص المكتسب من موقعه الوظيفي في أن يتخذ قرار أو يصدر أمر يقصد به:", "o": ["السلطة الوظيفية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 1, "e": "السلطة الإدارية تأتي من المنصب الوظيفي الرسمي وتمنح حق إصدار الأوامر واتخاذ القرارات.", "f": "", "d": null}, {"n": 102, "t": "mcq", "q": "القوة التي يستمدها القائد من السمات الشخصية التي يتميز بها وتسمى (كاريزما القائد) تُعرف باسم:", "o": ["القوة الشرعية", "قوة الخبرة", "القوة المرجعية", "قوة المكافأة"], "a": 2, "e": "القوة المرجعية (الكاريزما) تنبع من إعجاب المرؤوسين بشخصية القائد وسماته ورغبتهم في الاقتداء به.", "f": "", "d": null}, {"n": 103, "t": "mcq", "q": "تعطى للشخص الحق في تنفيذ الأعمال والمسئوليات الموكلة إليه دون الرجوع للرؤساء:", "o": ["السلطة التنفيذية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 0, "e": "السلطة التنفيذية تمنح صاحبها صلاحية مباشرة لتنفيذ الأعمال الموكلة له واتخاذ قرارات التنفيذ.", "f": "", "d": null}, {"n": 104, "t": "mcq", "q": "أسلوب إداري يقوم على تدبير أزمة غير حقيقية وذلك للتعامل مع بعض المشكلات الحقيقية يُعرف باسم:", "o": ["إدارة الأزمات", "الإدارة بالأزمات", "الإدارة بالاستثناء", "الإدارة بالجودة الشاملة"], "a": 1, "e": "الفرق مهم: «إدارة الأزمات» = التعامل مع أزمة حقيقية، أما «الإدارة بالأزمات» = افتعال أزمة غير حقيقية لتغطية أو حل مشكلة أخرى.", "f": "", "d": null}, {"n": 105, "t": "mcq", "q": "حق الشخص في توجيه النصح والإرشاد دون أن يكون هناك إلزام بضرورة قبول النصح تُعرف باسم:", "o": ["السلطة التنفيذية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 2, "e": "السلطة الاستشارية دورها تقديم الرأي والنصح الفني فقط دون سلطة إلزام أو أمر.", "f": "", "d": null}, {"n": 106, "t": "mcq", "q": "يمكن زيادة عنصر القدرة لدى العامل من خلال ما يلي ما عدا:", "o": ["التعليم", "الحافز", "التدريب", "الخبرة"], "a": 1, "e": "الحافز يرفع الرغبة، وليس القدرة (القدرة تأتي بالتعليم والتدريب والخبرة).", "f": "", "d": 38}, {"n": 107, "t": "mcq", "q": "القوة المرتبطة بالقدرة على تقديم شيء ذي قيمة للمرؤوسين تُعرف باسم:", "o": ["القوة المرجعية", "قوة الخبرة", "قوة المكافأة", "لا شيء مما سبق"], "a": 2, "e": "قوة المكافأة مرتبطة بقدرة القائد على إثابة المرؤوس مادياً أو معنوياً.", "f": "", "d": 99}, {"n": 108, "t": "mcq", "q": "القوة التي أساسها ما يمتلكه القائد من معارف ومهارات وقدرات متخصصة تجعله في مركز مرموق أمام مرؤوسيه تُعرف باسم:", "o": ["القوة الشرعية", "قوة الخبرة", "قوة الإعجاب", "القوة المرجعية"], "a": 1, "e": "مصدر قوة الخبرة هو التخصص والمهارة والمعرفة العملية.", "f": "", "d": 100}, {"n": 109, "t": "mcq", "q": "حق الشخص المكتسب من موقعه الوظيفي في أن يتخذ قرار أو يصدر أمر يقصد به:", "o": ["السلطة الوظيفية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 1, "e": "السلطة الإدارية تُستمد من الموقع الرسمي في الهيكل التنظيمي.", "f": "", "d": 101}, {"n": 110, "t": "mcq", "q": "القوة التي يستمدها القائد من السمات الشخصية التي يتميز بها وتسمى (كاريزما القائد) تُعرف باسم:", "o": ["القوة الشرعية", "قوة الخبرة", "القوة المرجعية", "قوة المكافأة"], "a": 2, "e": "الكاريزما والجاذبية الشخصية هي أساس القوة المرجعية.", "f": "", "d": 102}, {"n": 111, "t": "mcq", "q": "تعطى للشخص الحق في تنفيذ الأعمال والمسئوليات الموكلة إليه دون الرجوع للرؤساء:", "o": ["السلطة التنفيذية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 0, "e": "السلطة التنفيذية تمكّن الفرد من مباشرة مهامه التنفيذية بنفسه.", "f": "", "d": 103}, {"n": 112, "t": "mcq", "q": "أسلوب إداري يقوم على تدبير أزمة غير حقيقية وذلك للتعامل مع بعض المشكلات الحقيقية يُعرف باسم:", "o": ["إدارة الأزمات", "الإدارة بالأزمات", "الإدارة بالاستثناء", "الإدارة بالجودة الشاملة"], "a": 1, "e": "افتعال أو تدبير أزمة مصطنعة يُسمى أسلوب «الإدارة بالأزمات».", "f": "", "d": 104}, {"n": 113, "t": "mcq", "q": "حق الشخص في توجيه النصح والإرشاد دون أن يكون هناك إلزام بضرورة قبول النصح تُعرف باسم:", "o": ["السلطة التنفيذية", "السلطة الإدارية", "السلطة الاستشارية", "سلطة الموقف"], "a": 2, "e": "المستشار يقدم رأياً غير ملزم، وهذه هي السلطة الاستشارية.", "f": "", "d": 105}, {"n": 114, "t": "tf", "q": "الكفاءة مرتبطة بالأهداف المرغوبة بينما الفاعلية مرتبطة بالاستخدام.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الصواب هو العكس: الكفاءة = الاستخدام الأمثل للموارد، والفاعلية = تحقيق الأهداف.", "f": "", "d": 55}, {"n": 115, "t": "tf", "q": "الإدارة إقليمية التطبيق عالمية المبادئ.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ المبادئ العلمية للإدارة عالمية، بينما يتكيف تطبيقها حسب ظروف وثقافة كل إقليم ودولة.", "f": "", "d": null}, {"n": 116, "t": "mcq", "q": "فعل الأشياء الصحيحة بطريقة صحيحة في الوقت المناسب يقصد بها:", "o": ["الفاعلية", "الكفاءة", "الإنتاجية", "لا شيء مما سبق"], "a": 0, "e": "الإجابة المعتمدة في البنك هي «الفاعلية» (راجع س27).", "f": "note", "d": 27}, {"n": 117, "t": "mcq", "q": "وضع برنامج مدروس لكيفية إنجاز عمل ما في المستقبل يقصد به وظيفة:", "o": ["التخطيط", "التنظيم", "التوجيه", "الرقابة"], "a": 0, "e": "التفكير والتقرير مسبقاً فيما يجب عمله مستقبلاً هو جوهر وظيفة التخطيط.", "f": "", "d": null}, {"n": 118, "t": "mcq", "q": "الأنشطة المتعلقة بإرشاد المرؤوسين والإشراف عليهم يقصد بها وظيفة:", "o": ["التخطيط", "التنظيم", "التوجيه", "الرقابة"], "a": 2, "e": "إرشاد وتحفيز والإشراف المباشر على المرؤوسين يتم ضمن وظيفة التوجيه.", "f": "", "d": null}, {"n": 119, "t": "tf", "q": "إدارة الأعمال أكبر حجماً من الإدارة العامة من حيث عدد العاملين والإدارات.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الإدارة العامة (الحكومية) هي الأكبر حجماً عادةً من حيث الموظفين والأجهزة.", "f": "", "d": null}, {"n": 120, "t": "mcq", "q": "ينفقون الجزء الأكبر من وقتهم في عمليات التوجيه والرقابة:", "o": ["مديري الإدارة الدنيا", "مديري الإدارة العليا", "مديري الإدارة الوسطى", "كل الإجابات صحيحة"], "a": 0, "e": "مديرو الإدارة الدنيا يتعاملون يومياً مع التنفيذ والمشرفين والعمال.", "f": "", "d": 8}, {"n": 121, "t": "tf", "q": "يطلق على نظرية الإدارة الموقفية مصطلح نظرية الظروف.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ الاسم البديل للنظرية الموقفية هو نظرية الظروف.", "f": "", "d": 9}, {"n": 122, "t": "tf", "q": "يفضل أسلوب اللامركزية عن أسلوب المركزية في الإدارة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ لا يُفضل أسلوب على آخر بشكل مطلق، بل يعتمد الاختيار على الظروف وطبيعة النشاط والمزج بينهما.", "f": "", "d": null}, {"n": 123, "t": "mcq", "q": "تشير ......... إلى قيام أجهزة رقابية مستقلة عن المنظمة بالرقابة على أعمالها.", "o": ["الرقابة الخارجية", "الرقابة الداخلية", "الرقابة القبلية", "الرقابة المستندية"], "a": 0, "e": "الأجهزة الرقابية المستقلة خارج المنظمة تمثل الرقابة الخارجية.", "f": "", "d": 13}, {"n": 124, "t": "tf", "q": "الرقابة القبلية هي تلك التي تتم عن طريق متابعة الأعمال وحصرها ومقارنتها بالمعايير المرسومة.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الرقابة القبلية تكون قبل التنفيذ للوقاية من الأخطاء.", "f": "", "d": 14}, {"n": 125, "t": "mcq", "q": "يطلق مصطلح .......... على المعتقدات والتوقعات والقيم المشتركة فيما بين أعضاء المنظمة.", "o": ["الثقافة التنظيمية", "الهيكل التنظيمي", "السلوك التنظيمي", "التهكم التنظيمي"], "a": 0, "e": "القيم والمعتقدات المشتركة هي تعريف الثقافة التنظيمية.", "f": "", "d": 18}, {"n": 126, "t": "mcq", "q": "الغاية الفريدة التي تميز المنشأة عن باقي المنشآت الأخرى تُعرف باسم:", "o": ["الرسالة", "الرؤية", "الغايات", "الأهداف"], "a": 0, "e": "الرسالة هي الغاية الفريدة التي تحدد هوية المنشأة ومجال عملها وتميزها.", "f": "", "d": 20}, {"n": 127, "t": "mcq", "q": "إصدار القائد الأوامر وإمداد المرؤوسين بكل ما يحفزهم يُعرف باسم الدور:", "o": ["الإنساني", "التنظيمي", "الاجتماعي", "لا توجد إجابة"], "a": 1, "e": "إصدار الأوامر والتوجيه والتحفيز في البنك مصنف كدور تنظيمي للقائد.", "f": "", "d": 22}, {"n": 128, "t": "mcq", "q": "مجموعة من الكلمات أو الحروف أو الأرقام أو مزيج من هؤلاء جميعاً تُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 1, "e": "الكلمات والحروف والأرقام تُشكل الاسم التجاري (Brand Name).", "f": "", "d": 24}, {"n": 129, "t": "mcq", "q": "تقييم قائم على تخمينات وتوقعات من المديرين عن أداء سابق للمرؤوسين:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 3, "e": "الاعتماد على توقعات وانطباعات سابقة بدلاً من الأداء الفعلي يُسمى هنا خطأ الانطباع الأول.", "f": "", "d": 26}, {"n": 130, "t": "mcq", "q": "تشير ......... إلى تلك التي تمارسها المحاكم ومجلس الدولة.", "o": ["الرقابة الخارجية", "الرقابة الشعبية", "الرقابة القضائية", "الرقابة التشريعية"], "a": 2, "e": "المحاكم ومجلس الدولة جهات تمارس الرقابة القضائية.", "f": "", "d": null}, {"n": 131, "t": "mcq", "q": "التقييم بغض النظر عن نتائج الأداء الفعلية للعاملين لأسباب نفسية أو اجتماعية أو دينية أو سياسية أو عمرية أو نوعية:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 2, "e": "التأثر بالعوامل الدينية أو العمرية أو النوعية أو الشخصية بعيداً عن الأداء يُعد تحيزاً.", "f": "", "d": 17}, {"n": 132, "t": "mcq", "q": "وظيفة تهدف إلى توضيح طبيعة العلاقات بين كل من الأعمال والأفراد:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 1, "e": "تحديد العلاقات الرسمية والمسؤوليات بين الأعمال والأفراد هو جوهر التنظيم.", "f": "", "d": 29}, {"n": 133, "t": "tf", "q": "يمكن تفويض السلطة ولا يمكن تفويض المسئولية.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ السلطة قابلة للتفويض لكن المسئولية النهائية تبقى على عاتق المدير.", "f": "", "d": 52}, {"n": 134, "t": "mcq", "q": "تعتبر بمثابة حلقة الوصل بين الإدارات المختلفة:", "o": ["مستوى الإدارة الدنيا", "مستوى الإدارة العليا", "مستوى الإدارة الوسطى", "كل ما سبق"], "a": 2, "e": "الإدارة الوسطى تنقل خطط الإدارة العليا للإدارة الدنيا وتنقل تقارير الدنيا للعليا، فهي حلقة الوصل.", "f": "", "d": null}, {"n": 135, "t": "mcq", "q": "سياسات لا تتوافر أمام صانعيها أية معلومات عن الموقف أو حالة معينة:", "o": ["التأكد التام", "المخاطرة", "عدم التأكد", "لا توجد إجابة"], "a": 2, "e": "عند انعدام المعلومات تماماً نكون في حالة عدم التأكد.", "f": "", "d": 30}, {"n": 136, "t": "mcq", "q": "نمط قيادة يعطي اهتماماً منخفضاً لكل من العمل والعاملين:", "o": ["النمط المنفصل", "النمط الموجه", "النمط المرتبط", "النمط المتكامل"], "a": 0, "e": "النمط المنفصل (Separated) يتسم بانخفاض الاهتمام بالعمل وبالعاملين معاً.", "f": "", "d": null}, {"n": 137, "t": "mcq", "q": "يشير تحليل البيئة الداخلية للمنظمة إلى تحليل ..............", "o": ["الفرص والتهديدات", "نقاط القوة والضعف", "سياسات المنافسين", "الحصة السوقية"], "a": 1, "e": "البيئة الداخلية تشمل موارد وقدرات المنظمة (نقاط القوة والضعف).", "f": "", "d": 81}, {"n": 138, "t": "mcq", "q": "تتمثل الخطوة الثالثة من خطوات الرقابة في:", "o": ["وضع وإعداد المعايير", "متابعة الأداء وقياسه", "مقارنة الأداء الفعلي بالمعايير", "اتخاذ الإجراءات التصحيحية"], "a": 2, "e": "الأولى: المعايير، الثانية: القياس، الثالثة: المقارنة، الرابعة: التصحيح.", "f": "", "d": 80}, {"n": 139, "t": "mcq", "q": "يقصد بمستوى نضج المرؤوسين:", "o": ["القدرة - الرغبة", "القدرة × الرغبة", "القدرة + الرغبة", "القدرة ÷ الرغبة"], "a": 1, "e": "القدرة × الرغبة تعبر عن حاصل الجاهزية الفعلية للمرؤوس.", "f": "", "d": 34}, {"n": 140, "t": "mcq", "q": "التعهد والالتزام بإنجاز الأعمال والوصول إلى بعض النتائج يقصد به:", "o": ["السلطة", "القوة", "المسئولية", "المساءلة"], "a": 2, "e": "المسئولية تعني الالتزام والتعهد بإنجاز العمل الموكل وتحقيق نتائجه.", "f": "", "d": 35}, {"n": 141, "t": "mcq", "q": "اتصالات تأتي من أعلى التنظيم إلى أسفله، للتعرف على الأوامر والتعليمات:", "o": ["الاتصالات الأفقية", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 2, "e": "من القمة (الرؤساء) إلى القاعدة (المرؤوسين) تُسمى اتصالات هابطة.", "f": "", "d": null}, {"n": 142, "t": "mcq", "q": "عمل الأشياء الصحيحة يقصد به:", "o": ["الإدارة", "المدير", "الكفاءة", "الفاعلية"], "a": 3, "e": "عمل الأشياء الصحيحة (تحقيق الأهداف) هو تعريف الفاعلية.", "f": "", "d": 36}, {"n": 143, "t": "mcq", "q": "وظيفة إرشاد وتوجيه المرؤوسين وترغيبهم في العمل تُعرف باسم:", "o": ["وظيفة التخطيط", "وظيفة التنظيم", "وظيفة التوجيه", "وظيفة الرقابة"], "a": 2, "e": "وظيفة التوجيه تختص بالإرشاد والقيادة والتحفيز.", "f": "", "d": null}, {"n": 144, "t": "mcq", "q": "تتمثل الوظائف الأساسية للمنظمة في:", "o": ["التخطيط، التنظيم، التوجيه، الرقابة", "الإنتاج، التسويق، شئون العاملين، الرقابة", "التخطيط، التنظيم، الفاعلية، الرقابة", "المشتريات، الإنتاج، التسويق، المالية"], "a": 3, "e": "وظائف المنظمة (المشروع) هي المشتريات، الإنتاج، التسويق، المالية — وليست وظائف الإدارة (انتبه لوجود كلمة الرقابة بالخطأ في ب).", "f": "", "d": null}, {"n": 145, "t": "tf", "q": "يعكس تركيز السلطة مفهوم اللامركزية، بينما يعكس تشتيت وتوزيع السلطة مبدأ المركزية.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة لأن العبارة عكست التعريفين: التركيز = المركزية، والتوزيع = اللامركزية.", "f": "", "d": null}, {"n": 146, "t": "mcq", "q": "الرقابة العلاجية يطلق عليها مصطلح:", "o": ["الرقابة الخارجية", "الرقابة الداخلية", "الرقابة القبلية", "الرقابة البعدية"], "a": 3, "e": "الرقابة البعدية تتم بعد انتهاء العمل لعلاج الأخطاء التي وقعت بالفعل، لذا تُسمى علاجية.", "f": "", "d": null}, {"n": 147, "t": "mcq", "q": "القرارات التي تتخذ عن طريق الإدارة الوسطى وترتبط بالخطط متوسطة الأجل تُعرف باسم القرارات:", "o": ["المتكررة", "الإستراتيجية", "الإدارية", "التشغيلية"], "a": 2, "e": "القرارات الإدارية (التكتيكية) تتخذها الإدارة الوسطى للخطط متوسطة الأجل.", "f": "", "d": null}, {"n": 148, "t": "mcq", "q": "القرارات التي تتطلب خبرة واسعة من متخذ القرار هي قرارات:", "o": ["مبرمجة", "متكررة", "غير مبرمجة", "تشغيلية"], "a": 2, "e": "القرارات غير المبرمجة تخص مواقف جديدة ومعقدة ليس لها قواعد جاهزة، فتتطلب خبرة وحكماً شخصياً واسعاً.", "f": "", "d": null}, {"n": 149, "t": "mcq", "q": "الخطوات التفصيلية للطريقة التي يتم بها تنفيذ الأعمال الروتينية مقدماً تُعرف باسم:", "o": ["السياسات", "الأهداف", "البرامج", "الإجراءات"], "a": 3, "e": "الإجراءات تحدد خطوات تنفيذ العمل الروتيني بشكل تفصيلي مسبق.", "f": "", "d": 37}, {"n": 150, "t": "tf", "q": "تختلف وظائف المدير عن وظائف الإدارة، فكلاهما لا يؤدي لنفس المعنى.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة حسب المعتمد في البنك.", "f": "", "d": 57}, {"n": 151, "t": "tf", "q": "يشترط في الهدف الجيد توافر إطار زمني محدد لإنجازه.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ يجب أن يرتبط الهدف الجيد بوقت محدد للإنجاز ليسهل قياسه ومتابعته.", "f": "", "d": null}, {"n": 152, "t": "tf", "q": "القائد والمدير مصطلحين لمعنى واحد.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ القائد يؤثر بقوة شخصيته، والمدير يستمد سلطته من منصبه الرسمي.", "f": "", "d": 53}, {"n": 153, "t": "tf", "q": "المهارة الفنية هي قدرة المدير على فهم طبيعة العمل المسئول عنه.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 0, "e": "عبارة صحيحة؛ المهارة الفنية هي الإلمام بتفاصيل العمل وأساليبه الفنية والتخصصية.", "f": "", "d": null}, {"n": 154, "t": "tf", "q": "العلم والفن جانبان متضادان في مجال الإدارة ومن الصعب أن يجتمعا سوياً.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ الإدارة تجمع بين العلم (الأسس والنظريات) والفن (مهارة التطبيق).", "f": "", "d": 61}, {"n": 155, "t": "tf", "q": "يمكن إتمام عملية الرقابة بدون تخطيط.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ لا توجد رقابة فعالة دون خطط ومعايير مسبقة للمقارنة بها.", "f": "", "d": 54}, {"n": 156, "t": "mcq", "q": "اتصالات تأتي من أسفل التنظيم إلى أعلى، للتعرف على ردود الأفعال تُعرف باسم الاتصالات:", "o": ["الأفقية", "الشفوية", "الهابطة", "الصاعدة"], "a": 3, "e": "من المرؤوسين إلى الرؤساء (تقارير، شكاوى، مقترحات، ردود أفعال) تُسمى اتصالات صاعدة.", "f": "", "d": null}, {"n": 157, "t": "mcq", "q": "يطلق مصطلح Threats على ..", "o": ["نقاط القوة", "نقاط الضعف", "الفرص", "التهديدات"], "a": 3, "e": "في تحليل SWOT: Strengths قوة، Weaknesses ضعف، Opportunities فرص، Threats تهديدات.", "f": "", "d": null}, {"n": 158, "t": "mcq", "q": "ثاني مراحل عملية صنع القرارات تُعرف باسم:", "o": ["تحديد البدائل", "تقييم البدائل", "جمع المعلومات", "تشخيص المشكلة"], "a": 2, "e": "بعد تشخيص المشكلة (المرحلة الأولى) تأتي مرحلة جمع المعلومات والبيانات (المرحلة الثانية).", "f": "", "d": null}, {"n": 159, "t": "mcq", "q": "يقصد بمستوى نضج المرؤوسين:", "o": ["(القدرة - الرغبة)", "(القدرة × الرغبة)", "(القدرة + الرغبة)", "(القدرة ÷ الرغبة)"], "a": 1, "e": "نضج المرؤوسين = القدرة × الرغبة.", "f": "", "d": 34}, {"n": 160, "t": "mcq", "q": "مجموعة من الكلمات أو الحروف أو الأرقام أو مزيج من هؤلاء جميعاً تُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 1, "e": "الاسم التجاري يمثل الكلمات أو الحروف أو الأرقام المميزة للمنتج.", "f": "", "d": 24}, {"n": 161, "t": "mcq", "q": "اتصالات تأتي من أعلى التنظيم إلى أسفله، للتعرف على الأوامر والتعليمات:", "o": ["الاتصالات الأفقية", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 2, "e": "الاتصالات الهابطة تحمل الأوامر والقرارات من الإدارة العليا إلى المستويات الأدنى.", "f": "", "d": 141}, {"n": 162, "t": "mcq", "q": "التأثر بصفة وحيدة في المرؤوس بدرجة تجعله يعممها على باقي المرؤوسين:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 1, "e": "الإجابة المعتمدة في البنك (ومُسطّر تحتها) هي «التعميم».", "f": "note", "d": 21}, {"n": 163, "t": "mcq", "q": "الرمز أو الشكل الذي يختاره المنتج حتى يسهل معرفته بمجرد النظر يُعرف باسم:", "o": ["العلامة التجارية", "الاسم التجاري", "الملكية الفكرية", "براءة الاختراع"], "a": 0, "e": "الشعار أو الرمز أو الشكل المميز بصرياً هو العلامة التجارية.", "f": "", "d": 25}, {"n": 164, "t": "mcq", "q": "الاتصالات التي تتم بين العاملين في مستوى إداري واحد، بهدف التنسيق والاستفادة من خبرات الزملاء:", "o": ["الاتصالات الأفقية", "الاتصالات الشفوية", "الاتصالات الهابطة", "الاتصالات الصاعدة"], "a": 0, "e": "التواصل بين الزملاء في نفس المستوى الوظيفي يُعرف بالاتصالات الأفقية.", "f": "", "d": 79}, {"n": 165, "t": "mcq", "q": "يشير تحليل البيئة للمنظمة إلى تحليل ..............", "o": ["الفرص والتهديدات", "نقاط القوة والضعف", "سياسات المنافسين", "(أ، ب) معاً"], "a": 3, "e": "ملحوظة: هذا السؤال لم يُسطّر تحته سهواً في ملف الـ PDF الأصلي؛ تحليل البيئة ككل يشمل الداخلية (قوة وضعف) والخارجية (فرص وتهديدات)، أي (أ، ب) معاً.", "f": "no_underline", "d": null}, {"n": 166, "t": "mcq", "q": "التقييم بغض النظر عن نتائج الأداء الفعلية للعاملين لأسباب نفسية أو اجتماعية أو عمرية أو نوعية:", "o": ["تأثير الهالة", "التعميم", "التحيز", "خطأ الانطباع الأول"], "a": 2, "e": "الحكم على العامل بسبب صفات شخصية/اجتماعية/عمرية بدلاً من أدائه يُعد تحيزاً.", "f": "", "d": null}, {"n": 167, "t": "mcq", "q": "يشير تحليل البيئة الخارجية للمنظمة إلى تحليل .............", "o": ["الفرص والتهديدات", "نقاط القوة والضعف", "سياسات المنافسين", "الحصة السوقية"], "a": 0, "e": "البيئة الخارجية تشمل الفرص والتهديدات (O & T) التي تواجه المنظمة من الخارج.", "f": "", "d": null}, {"n": 168, "t": "mcq", "q": "أولى مراحل عملية صنع القرارات تُعرف باسم:", "o": ["تحديد البدائل", "تقييم البدائل", "جمع المعلومات", "تشخيص المشكلة"], "a": 3, "e": "أول خطوة قبل جمع البيانات أو البحث عن حلول هي تحديد وتشخيص المشكلة بدقة.", "f": "", "d": null}, {"n": 169, "t": "tf", "q": "تنتهي عملية اتخاذ القرار باختيار البديل الأفضل وتنفيذه.", "o": ["عبارة صحيحة", "عبارة خاطئة"], "a": 1, "e": "عبارة خاطئة؛ لا تنتهي العملية عند التنفيذ فقط، بل تستمر بمرحلة المتابعة وتقييم نتائج التنفيذ للتأكد من حل المشكلة.", "f": "", "d": null}];
+    const TERMS_DATA = [{"n": 1, "q": "القدرة في التأثير على سلوك وأداء المرؤوسين وتوجيههم الاتجاه الصحيح.", "a": "القيادة", "e": "القيادة تقوم على التأثير الشخصي وتوجيه الأفراد نحو الهدف."}, {"n": 2, "q": "يستمد سلطته ونفوذه من قوة شخصيته وإعجاب المرؤوسين به وبقدرته.", "a": "القائد", "e": "الفرق الجوهري: القائد نفوذه من شخصيته، والمدير نفوذه من منصبه."}, {"n": 3, "q": "يستمد سلطته ونفوذه من منصبه الرسمي.", "a": "المدير", "e": "السلطة الرسمية الممنوحة من الهيكل التنظيمي تميّز المدير."}, {"n": 4, "q": "نمط قيادة يعطي اهتماماً منخفضاً لكل من العمل والعاملين.", "a": "النمط المنفصل", "e": "في نموذج ريدين: منخفض في بُعد العمل ومنخفض في بُعد العلاقات."}, {"n": 5, "q": "نمط قيادة يهتم بالعمل إلى أقصى درجة، بينما يكون اهتمامه بالعاملين عند الحد الأدنى.", "a": "النمط الموجه", "e": "يُركز كلياً على إنجاز المهمة دون الاهتمام بالعلاقات الإنسانية."}, {"n": 6, "q": "نمط قيادة يهتم بالعاملين إلى أقصى درجة، بينما يكون اهتمامه بالعمل عند الحد الأدنى.", "a": "النمط المرتبط", "e": "يركز على راحة وعلاقات الموظفين على حساب إنجاز العمل."}, {"n": 7, "q": "نمط قيادة يسعى لتحقيق الاهتمام بكل من العمل والعاملين.", "a": "النمط المتكامل", "e": "أفضل أنماط ريدين لأنه يوازن بدرجة عالية بين المهمة والعنصر البشري."}, {"n": 8, "q": "عملية التأكد من أن الخطط الموضوعة قد نفذت كما ينبغي أن يكون.", "a": "الرقابة", "e": "وظيفة متابعة التنفيذ ومقارنته بالخطة الموضوعة."}, {"n": 9, "q": "كيان اجتماعي ينشأ لتحقيق أهداف محددة من خلال الجهد الجماعي.", "a": "المنظمة", "e": "أي تجمّع بشري منظم يسعى لهدف مشترك يُسمى المنظمة."}, {"n": 10, "q": "علاقة بين المدخلات والمخرجات.", "a": "الكفاءة", "e": "الكفاءة تقيس نسبة المخرجات للمدخلات (أقل موارد لأكبر ناتج)."}, {"n": 11, "q": "جودة المخرجات من وجهة نظر مستخدميها.", "a": "الفاعلية", "e": "الفاعلية تركز على مدى رضا وتحقق الهدف المطلوب من المخرجات."}, {"n": 12, "q": "مجموعة من المبادئ أو المفاهيم أو المعتقدات التي توجه تصرفات الإنسان وتحدد أهداف حياته.", "a": "القيم", "e": "القيم تشكل المعايير والمعتقدات الداخلية الموجهة للسلوك."}, {"n": 13, "q": "الوظائف التي تبدي بالنصح للآخرين ولكن ليس لديها سلطة اتخاذ القرارات.", "a": "الاستشارية", "e": "الوظيفة الاستشارية تقدم المشورة الفنية دون حق الإلزام."}, {"n": 14, "q": "وظائف تحمل ألقاب وظيفية مشابهة لألقاب المديرين.", "a": "المساعدة", "e": "مثل مساعد مدير أو نائب مدير؛ تحمل لقباً مشابهاً لمساعدة المدير."}, {"n": 15, "q": "تعبير عن رؤية المنظمة لمن له حق التأثير على الآخرين.", "a": "السلطة", "e": "تمنح الصلاحية الشرعية للتأثير وإصدار الأوامر داخل المنظمة."}, {"n": 16, "q": "عملية يتم من خلالها تبادل المعلومات بين مرسل ومستقبل.", "a": "الاتصالات", "e": "عناصر الاتصال الأساسية: مرسل، رسالة، قناة، مستقبل، وتغذية راجعة."}, {"n": 17, "q": "الحالة المثالية التي يتخذ فيها القرار الصحيح بدقة لأن نتائجه معروفة.", "a": "التأكد", "e": "حالة توافر كافة المعلومات ومعرفة النتيجة مسبقاً بدقة."}, {"n": 18, "q": "الحالة الأكثر شيوعاً ويمكن للمدير مواجهتها والتنبؤ بنتائجها.", "a": "المخاطرة", "e": "تتوفر فيها معلومات جزئية تسمح بحساب احتمالات النتائج."}, {"n": 19, "q": "حالة فيها يكون المدير متأكد من نتائج القرار وغير قادر على تحديد احتمالات تلك النتائج.", "a": "عدم التأكد", "e": "ملحوظة نصية من البنك: المقصود عملياً «غير متأكد» من نتائج القرار وعاجز عن تحديد احتمالاتها (الكلمة مطبوعة «متأكد» خطأً في الملف الأصلي)."}];
+    const TERM_OPTIONS = ["القيادة", "القائد", "المدير", "النمط المنفصل", "النمط الموجه", "النمط المرتبط", "النمط المتكامل", "الرقابة", "المنظمة", "الكفاءة", "الفاعلية", "القيم", "الاستشارية", "المساعدة", "السلطة", "الاتصالات", "التأكد", "المخاطرة", "عدم التأكد"];
+    const OPT_LETTERS = ["أ", "ب", "ج", "د"];
+    const STORAGE_KEY = "eng_oufaa_mgmt_2026_v1";
+    const RING_CIRC = 289.03;
+
+    const SVG_CHECK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+    const SVG_CROSS = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+    const SVG_MOON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    const SVG_SUN = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+    const SVG_INFO = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>';
+
+    let state = {
+      q1: {},
+      terms: {},
+      theme: "light"
+    };
+
+    let activeTab = "q1";
+    let activeFilter = "all";
+    let hideDups = false;
+    let searchQuery = "";
+
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed && typeof parsed === "object") {
+          state.q1 = parsed.q1 || {};
+          state.terms = parsed.terms || {};
+          state.theme = parsed.theme || "light";
+        }
+      }
+    } catch (e) {}
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("theme-btn").innerHTML = state.theme === "dark" ? SVG_SUN : SVG_MOON;
+    }
+
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function normSearch(s) {
+      return String(s || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي");
+    }
+
+    function computeStats() {
+      let solved = 0, ok = 0, bad = 0;
+      let q1All = 0, q1Mcq = 0, q1Tf = 0, q1Unsolved = 0, q1Wrong = 0;
+
+      Q_DATA.forEach(item => {
+        const countedInPool = !(hideDups && item.d !== null);
+        const answered = Object.prototype.hasOwnProperty.call(state.q1, item.n);
+        if (answered) {
+          solved++;
+          if (state.q1[item.n] === item.a) ok++;
+          else bad++;
+        }
+        if (countedInPool) {
+          q1All++;
+          if (item.t === "mcq") q1Mcq++;
+          else q1Tf++;
+          if (!answered) q1Unsolved++;
+          else if (state.q1[item.n] !== item.a) q1Wrong++;
+        }
+      });
+
+      TERMS_DATA.forEach(item => {
+        const ts = state.terms[item.n];
+        if (ts && ts.checked) {
+          solved++;
+          if (ts.sel === item.a) ok++;
+          else bad++;
+        }
+      });
+
+      const total = Q_DATA.length + TERMS_DATA.length;
+      const pct = solved > 0 ? Math.round((ok / solved) * 100) : 0;
+      const overallPct = Math.round((solved / total) * 100);
+      return { solved, ok, bad, total, pct, overallPct, q1All, q1Mcq, q1Tf, q1Unsolved, q1Wrong };
+    }
+
+    function updateHeader() {
+      const s = computeStats();
+      document.getElementById("st-solved").textContent = s.solved;
+      document.getElementById("st-total").textContent = s.total;
+      document.getElementById("st-pct").textContent = s.pct + "%";
+      document.getElementById("st-ok").textContent = s.ok;
+      document.getElementById("st-bad").textContent = s.bad;
+      document.getElementById("progress-fill").style.width = s.overallPct + "%";
+
+      document.getElementById("sum-solved").textContent = s.solved + "/" + s.total;
+      document.getElementById("sum-ok").textContent = s.ok;
+      document.getElementById("sum-bad").textContent = s.bad;
+      document.getElementById("sum-pct").textContent = s.pct + "%";
+
+      const ring = document.getElementById("ring-prog");
+      ring.style.strokeDashoffset = (RING_CIRC * (1 - s.pct / 100)).toFixed(2);
+
+      // Update filter counts
+      document.getElementById("cnt-all").textContent = s.q1All;
+      document.getElementById("cnt-mcq").textContent = s.q1Mcq;
+      document.getElementById("cnt-tf").textContent = s.q1Tf;
+      document.getElementById("cnt-unsolved").textContent = s.q1Unsolved;
+      document.getElementById("cnt-wrong").textContent = s.q1Wrong;
+    }
+
+    function updateEntryBanner() {
+      const s = computeStats();
+      const rh = document.getElementById("resume-hint");
+      const btnText = document.getElementById("start-btn-text");
+      if (s.solved > 0) {
+        rh.style.display = "inline-block";
+        rh.textContent = `تقدم محفوظ: ${s.solved} من ${s.total} سؤال • دقة ${s.pct}%`;
+        btnText.textContent = "استكمال الامتحان";
+      } else {
+        rh.style.display = "none";
+        btnText.textContent = "ابدأ الامتحان الآن";
+      }
+    }
+
+    function renderQ1() {
+      const container = document.getElementById("questions-container");
+      const meta = document.getElementById("results-meta");
+      const nq = normSearch(searchQuery);
+      const isNumSearch = /^\d+$/.test(nq);
+
+      const filtered = Q_DATA.filter(item => {
+        if (hideDups && item.d !== null) return false;
+        const answered = Object.prototype.hasOwnProperty.call(state.q1, item.n);
+        if (activeFilter === "mcq" && item.t !== "mcq") return false;
+        if (activeFilter === "tf" && item.t !== "tf") return false;
+        if (activeFilter === "unsolved" && answered) return false;
+        if (activeFilter === "wrong" && !(answered && state.q1[item.n] !== item.a)) return false;
+
+        if (nq) {
+          if (isNumSearch) {
+            return String(item.n) === nq;
+          }
+          const haystack = normSearch(item.q + " " + item.o.join(" ") + " " + item.e);
+          return haystack.includes(nq);
+        }
+        return true;
+      });
+
+      meta.innerHTML = `<span>عرض <strong>${filtered.length}</strong> سؤال</span>${hideDups ? '<span class="badge badge-gold">بدون المكرر</span>' : ''}`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <div>لا توجد أسئلة مطابقة لهذا الفلتر أو البحث حالياً</div>
+          </div>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach(item => {
+        const answered = Object.prototype.hasOwnProperty.call(state.q1, item.n);
+        const picked = state.q1[item.n];
+        const isCorrect = answered && picked === item.a;
+
+        const card = document.createElement("article");
+        card.className = "q-card" + (answered ? (isCorrect ? " is-correct" : " is-wrong") : "");
+
+        const badges = [];
+        if (item.t === "tf") badges.push(`<span class="badge badge-tf">صح / غلط</span>`);
+        if (item.d !== null) badges.push(`<span class="badge">مكرر من س${item.d}</span>`);
+        if (item.f === "no_underline") badges.push(`<span class="badge badge-warn">مكمّل (غير مسطّر في الملف)</span>`);
+
+        const optsHtml = item.o.map((optText, idx) => {
+          let cls = "opt-btn";
+          let mark = "";
+          if (answered) {
+            if (idx === item.a) {
+              cls += " opt-correct";
+              mark = SVG_CHECK;
+            } else if (idx === picked && picked !== item.a) {
+              cls += " opt-wrong";
+              mark = SVG_CROSS;
+            } else {
+              cls += " opt-dim";
+            }
+          }
+          return `<button type="button" class="${cls}" data-q="${item.n}" data-idx="${idx}" ${answered ? "disabled" : ""}>
+            <span class="opt-key">${OPT_LETTERS[idx]}</span>
+            <span class="opt-label">${esc(optText)}</span>
+            <span class="opt-mark">${mark}</span>
+          </button>`;
+        }).join("");
+
+        const expTitle = answered
+          ? (isCorrect
+            ? `<div class="exp-title t-ok">${SVG_CHECK}<span>إجابة صحيحة — شرح مبسط:</span></div>`
+            : `<div class="exp-title t-bad">${SVG_CROSS}<span>إجابة خاطئة (الصح: ${OPT_LETTERS[item.a]}- ${esc(item.o[item.a])}) — شرح مبسط:</span></div>`)
+          : "";
+
+        card.innerHTML = `
+          <div class="q-head">
+            <span class="q-num">${item.n}</span>
+            <div class="q-body">
+              <div class="q-text">${esc(item.q)}</div>
+              ${badges.length ? `<div class="q-badges">${badges.join("")}</div>` : ""}
+            </div>
+          </div>
+          <div class="opts-list ${item.t === "tf" ? "opts-tf" : ""}">${optsHtml}</div>
+          <div class="exp-box ${answered ? "show" : ""}">
+            ${expTitle}
+            <div>${esc(item.e)}</div>
+          </div>
+        `;
+        frag.appendChild(card);
+      });
+
+      container.innerHTML = "";
+      container.appendChild(frag);
+
+      container.querySelectorAll(".opt-btn:not(:disabled)").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const qNum = Number(btn.dataset.q);
+          const idx = Number(btn.dataset.idx);
+          state.q1[qNum] = idx;
+          saveState();
+          updateHeader();
+          updateSingleQCard(btn.closest(".q-card"), qNum);
+        });
+      });
+    }
+
+    function updateSingleQCard(card, qNum) {
+      const item = Q_DATA.find(x => x.n === qNum);
+      if (!item || !card) return;
+      const picked = state.q1[qNum];
+      const isCorrect = picked === item.a;
+      card.className = "q-card " + (isCorrect ? "is-correct" : "is-wrong");
+
+      card.querySelectorAll(".opt-btn").forEach(btn => {
+        const idx = Number(btn.dataset.idx);
+        btn.disabled = true;
+        btn.classList.remove("opt-correct", "opt-wrong", "opt-dim");
+        const markEl = btn.querySelector(".opt-mark");
+        if (idx === item.a) {
+          btn.classList.add("opt-correct");
+          markEl.innerHTML = SVG_CHECK;
+        } else if (idx === picked && picked !== item.a) {
+          btn.classList.add("opt-wrong");
+          markEl.innerHTML = SVG_CROSS;
+        } else {
+          btn.classList.add("opt-dim");
+        }
+      });
+
+      const exp = card.querySelector(".exp-box");
+      exp.innerHTML = `
+        <div class="exp-title ${isCorrect ? "t-ok" : "t-bad"}">
+          ${isCorrect
+            ? `${SVG_CHECK}<span>إجابة صحيحة — شرح مبسط:</span>`
+            : `${SVG_CROSS}<span>إجابة خاطئة (الصح: ${OPT_LETTERS[item.a]}- ${esc(item.o[item.a])}) — شرح مبسط:</span>`}
+        </div>
+        <div>${esc(item.e)}</div>
+      `;
+      exp.classList.add("show");
+    }
+
+    function renderTerms() {
+      const container = document.getElementById("questions-container");
+      const meta = document.getElementById("results-meta");
+      const shuffledOpts = [...new Set(TERM_OPTIONS)].sort((a, b) => a.localeCompare(b, "ar"));
+
+      meta.innerHTML = `<span>عرض <strong>${TERMS_DATA.length}</strong> مصطلح علمي</span><span class="badge badge-gold">قائمة اختيار موحدة</span>`;
+
+      const frag = document.createDocumentFragment();
+      TERMS_DATA.forEach(item => {
+        const ts = state.terms[item.n] || { sel: "", checked: false, revealed: false };
+        const isCorrect = ts.checked && ts.sel === item.a;
+
+        const card = document.createElement("article");
+        card.className = "q-card" + (ts.checked ? (isCorrect ? " is-correct" : " is-wrong") : "");
+
+        const selectOpts = [`<option value="">— اختر المصطلح العلمي المناسب —</option>`]
+          .concat(shuffledOpts.map(opt => `<option value="${esc(opt)}" ${ts.sel === opt ? "selected" : ""}>${esc(opt)}</option>`))
+          .join("");
+
+        const showExp = ts.checked || ts.revealed;
+        let expHtml = "";
+        if (showExp) {
+          const title = ts.checked
+            ? (isCorrect
+              ? `<div class="exp-title t-ok">${SVG_CHECK}<span>إجابة صحيحة!</span></div>`
+              : `<div class="exp-title t-bad">${SVG_CROSS}<span>إجابة غير صحيحة — راجع المصطلح الصحيح:</span></div>`)
+            : `<div class="exp-title t-info">${SVG_INFO}<span>الإجابة النموذجية:</span></div>`;
+          expHtml = `
+            ${title}
+            <div class="term-ans-pill">${SVG_CHECK}<span>${esc(item.a)}</span></div>
+            <div>${esc(item.e)}</div>
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="q-head">
+            <span class="q-num">${item.n}</span>
+            <div class="q-body">
+              <div class="q-text">${esc(item.q)}</div>
+              <div class="q-badges"><span class="badge badge-gold">مصطلح علمي</span></div>
+            </div>
+          </div>
+          <div class="term-controls">
+            <select class="term-select" data-t="${item.n}" ${ts.checked ? "disabled" : ""}>${selectOpts}</select>
+            <button type="button" class="btn-exec btn-primary" data-check="${item.n}" ${ts.checked ? "disabled" : ""}>تحقق</button>
+            <button type="button" class="btn-exec btn-ghost" data-reveal="${item.n}">${ts.revealed ? "إخفاء الإجابة" : "إظهار الإجابة"}</button>
+          </div>
+          <div class="exp-box ${showExp ? "show" : ""}">${expHtml}</div>
+        `;
+        frag.appendChild(card);
+      });
+
+      container.innerHTML = "";
+      container.appendChild(frag);
+
+      container.querySelectorAll(".term-select").forEach(sel => {
+        sel.addEventListener("change", () => {
+          const n = Number(sel.dataset.t);
+          if (!state.terms[n]) state.terms[n] = { sel: "", checked: false, revealed: false };
+          state.terms[n].sel = sel.value;
+          sel.style.borderColor = "";
+          saveState();
+        });
+      });
+
+      container.querySelectorAll("[data-check]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const n = Number(btn.dataset.check);
+          const selEl = container.querySelector(`.term-select[data-t="${n}"]`);
+          if (!selEl.value) {
+            selEl.focus();
+            selEl.style.borderColor = "#d97706";
+            return;
+          }
+          state.terms[n] = { sel: selEl.value, checked: true, revealed: true };
+          saveState();
+          updateHeader();
+          renderTerms();
+        });
+      });
+
+      container.querySelectorAll("[data-reveal]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const n = Number(btn.dataset.reveal);
+          if (!state.terms[n]) state.terms[n] = { sel: "", checked: false, revealed: false };
+          state.terms[n].revealed = !state.terms[n].revealed;
+          saveState();
+          renderTerms();
+        });
+      });
+    }
+
+    function renderActiveTab() {
+      const filterBar = document.getElementById("filter-bar");
+      const revealAllBtn = document.getElementById("reveal-all-terms-btn");
+      document.getElementById("tab-q1").classList.toggle("active", activeTab === "q1");
+      document.getElementById("tab-terms").classList.toggle("active", activeTab === "terms");
+
+      if (activeTab === "q1") {
+        filterBar.style.display = "flex";
+        revealAllBtn.style.display = "none";
+        renderQ1();
+      } else {
+        filterBar.style.display = "none";
+        revealAllBtn.style.display = "inline-flex";
+        renderTerms();
+      }
+    }
+
+    // Init
+    applyTheme();
+    updateEntryBanner();
+
+    document.getElementById("start-btn").addEventListener("click", () => {
+      document.getElementById("entry-screen").style.display = "none";
+      document.getElementById("exam-app").style.display = "block";
+      updateHeader();
+      renderActiveTab();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    });
+
+    document.getElementById("home-btn").addEventListener("click", () => {
+      updateEntryBanner();
+      document.getElementById("exam-app").style.display = "none";
+      document.getElementById("entry-screen").style.display = "flex";
+      window.scrollTo({ top: 0, behavior: "instant" });
+    });
+
+    document.getElementById("tab-q1").addEventListener("click", () => {
+      activeTab = "q1";
+      renderActiveTab();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("tab-terms").addEventListener("click", () => {
+      activeTab = "terms";
+      renderActiveTab();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.querySelectorAll(".filter-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".filter-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        activeFilter = pill.dataset.filter;
+        renderQ1();
+      });
+    });
+
+    document.getElementById("hide-dups").addEventListener("change", (e) => {
+      hideDups = e.target.checked;
+      updateHeader();
+      renderQ1();
+    });
+
+    const searchInput = document.getElementById("search-input");
+    const searchClear = document.getElementById("search-clear");
+    searchInput.addEventListener("input", () => {
+      searchQuery = searchInput.value;
+      searchClear.classList.toggle("show", searchQuery.length > 0);
+      renderQ1();
+    });
+    searchClear.addEventListener("click", () => {
+      searchQuery = "";
+      searchInput.value = "";
+      searchClear.classList.remove("show");
+      searchInput.focus();
+      renderQ1();
+    });
+
+    document.getElementById("theme-btn").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      saveState();
+      applyTheme();
+    });
+
+    // Reset Modal
+    const resetModal = document.getElementById("reset-modal");
+    const openResetModal = () => resetModal.classList.add("show");
+    const closeResetModal = () => resetModal.classList.remove("show");
+
+    document.getElementById("reset-btn").addEventListener("click", openResetModal);
+    document.getElementById("summary-reset-btn").addEventListener("click", openResetModal);
+    document.getElementById("cancel-reset-btn").addEventListener("click", closeResetModal);
+    resetModal.addEventListener("click", (e) => {
+      if (e.target === resetModal) closeResetModal();
+    });
+    document.getElementById("confirm-reset-btn").addEventListener("click", () => {
+      state.q1 = {};
+      state.terms = {};
+      saveState();
+      closeResetModal();
+      updateHeader();
+      updateEntryBanner();
+      renderActiveTab();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("review-wrong-btn").addEventListener("click", () => {
+      activeTab = "q1";
+      activeFilter = "wrong";
+      searchQuery = "";
+      searchInput.value = "";
+      searchClear.classList.remove("show");
+      document.querySelectorAll(".filter-pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.filter === "wrong");
+      });
+      renderActiveTab();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("reveal-all-terms-btn").addEventListener("click", () => {
+      TERMS_DATA.forEach(item => {
+        if (!state.terms[item.n]) state.terms[item.n] = { sel: "", checked: false, revealed: true };
+        else state.terms[item.n].revealed = true;
+      });
+      saveState();
+      renderTerms();
+    });
+
+    // Floating scroll-to-top
+    const fabTop = document.getElementById("fab-top");
+    window.addEventListener("scroll", () => {
+      fabTop.classList.toggle("show", window.scrollY > 380);
+    }, { passive: true });
+    fabTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
